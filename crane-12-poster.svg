@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1390" viewBox="0 0 1100 1390" role="img" aria-labelledby="title desc">
+<title id="title">滑車とワイヤロープの計算ガイド</title><desc id="desc">4本掛けの理想条件で張力5kN、巻取り長さ12m、荷の巻上速度10m/minを求める復習ポスター。</desc>
+<defs><marker id="up" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#b92e35"/></marker></defs>
+<style>text{font-family:"Hiragino Kaku Gothic ProN","Noto Sans CJK JP",Meiryo,sans-serif;fill:#142f49} .white{fill:#fff} .answer{fill:#ba252d}</style>
+<rect width="1100" height="1390" fill="#fff"/>
+<rect x="25" y="20" width="1050" height="52" rx="12" fill="#142f49"/><text x="48" y="55" font-size="28" font-weight="700" class="white">HBJ クレーン講座　｜　第12話 特別編</text>
+<text x="550" y="135" text-anchor="middle" font-size="49" font-weight="800">滑車とワイヤロープの計算ガイド</text>
+<rect x="25" y="157" width="1050" height="60" rx="13" fill="#fff0bc"/><text x="550" y="197" text-anchor="middle" font-size="37" font-weight="800" class="answer">張力・巻取り長さ・巻上速度　割る・掛ける・割る！</text>
+<g transform="translate(25 235)"><rect width="1050" height="310" rx="18" fill="#eef6fb" stroke="#a4c8e1" stroke-width="2"/>
+<g transform="translate(0 -22) scale(.93)"><g transform="translate(15 40)">
+ <rect x="40" y="24" width="270" height="12" rx="4" fill="#7c91a6"/><path d="M160 36 V85 M280 36 V85" stroke="#7c91a6" stroke-width="7"/>
+ <path d="M100 195 V235 H220 V195 M160 235 V251" stroke="#63778a" stroke-width="8" fill="none" stroke-linejoin="round"/>
+ <circle cx="160" cy="85" r="30" fill="#f5c951" stroke="#30495c" stroke-width="3"/><circle cx="280" cy="85" r="30" fill="#f5c951" stroke="#30495c" stroke-width="3"/><circle cx="100" cy="195" r="30" fill="#f5c951" stroke="#30495c" stroke-width="3"/><circle cx="220" cy="195" r="30" fill="#f5c951" stroke="#30495c" stroke-width="3"/>
+ <path d="M70 37 V195 A30 30 0 0 0 130 195 V85 A30 30 0 0 1 190 85 V195 A30 30 0 0 0 250 195 V85 A30 30 0 0 1 280 55 H330" stroke="#173c58" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="70" cy="37" r="6" fill="#173c58"/>
+ <circle cx="160" cy="85" r="6" fill="#30495c"/><circle cx="280" cy="85" r="6" fill="#30495c"/><circle cx="100" cy="195" r="6" fill="#30495c"/><circle cx="220" cy="195" r="6" fill="#30495c"/>
+ <rect x="314" y="40" width="31" height="30" rx="5" fill="#a5b9ca" stroke="#30495c" stroke-width="2"/><path d="M321 42 V68 M329 42 V68 M337 42 V68" stroke="#30495c" stroke-width="2"/>
+ <rect x="90" y="250" width="140" height="36" rx="6" fill="#f7d46b" stroke="#927423" stroke-width="2"/><text x="160" y="275" text-anchor="middle" font-size="23" font-weight="700">20 kN</text>
+ <rect x="45" y="113" width="50" height="25" rx="6" fill="#fff" stroke="#1a75a8"/><text x="70" y="131" text-anchor="middle" font-size="17" font-weight="700" fill="#165f91">5 kN</text><rect x="105" y="113" width="50" height="25" rx="6" fill="#fff" stroke="#1a75a8"/><text x="130" y="131" text-anchor="middle" font-size="17" font-weight="700" fill="#165f91">5 kN</text><rect x="165" y="113" width="50" height="25" rx="6" fill="#fff" stroke="#1a75a8"/><text x="190" y="131" text-anchor="middle" font-size="17" font-weight="700" fill="#165f91">5 kN</text><rect x="225" y="113" width="50" height="25" rx="6" fill="#fff" stroke="#1a75a8"/><text x="250" y="131" text-anchor="middle" font-size="17" font-weight="700" fill="#165f91">5 kN</text>
+ </g></g>
+<rect x="365" y="14" width="670" height="51" rx="11" fill="#175787"/>
+<text x="385" y="49" font-size="30" font-weight="700" class="white">1　1本当たりの張力</text>
+<text x="387" y="103" font-size="28" font-weight="700">荷の重さ ÷ 掛け数</text>
+<rect x="378" y="123" width="646" height="92" rx="12" fill="#fff" stroke="#9fc6e2" stroke-width="2"/>
+<text x="701" y="178" text-anchor="middle" font-size="49" font-weight="800">20 kN ÷ 4 ＝ <tspan class="answer">5 kN</tspan></text>
+<text x="389" y="254" font-size="22" font-weight="600">20 kNの荷を4本のロープ部分で支える。</text>
+<text x="389" y="284" font-size="19" fill="#46677f">掛け数：4　（荷を支えるロープ部分が4本）</text>
+</g><g transform="translate(25 560)"><rect width="1050" height="310" rx="18" fill="#eef6fb" stroke="#a4c8e1" stroke-width="2"/>
+<g transform="translate(0 -22) scale(.93)"><g transform="translate(15 40)">
+ <rect x="40" y="24" width="270" height="12" rx="4" fill="#7c91a6"/><path d="M160 36 V85 M280 36 V85" stroke="#7c91a6" stroke-width="7"/>
+ <path d="M100 195 V235 H220 V195 M160 235 V251" stroke="#63778a" stroke-width="8" fill="none" stroke-linejoin="round"/>
+ <circle cx="160" cy="85" r="30" fill="#f5c951" stroke="#30495c" stroke-width="3"/><circle cx="280" cy="85" r="30" fill="#f5c951" stroke="#30495c" stroke-width="3"/><circle cx="100" cy="195" r="30" fill="#f5c951" stroke="#30495c" stroke-width="3"/><circle cx="220" cy="195" r="30" fill="#f5c951" stroke="#30495c" stroke-width="3"/>
+ <path d="M70 37 V195 A30 30 0 0 0 130 195 V85 A30 30 0 0 1 190 85 V195 A30 30 0 0 0 250 195 V85 A30 30 0 0 1 280 55 H330" stroke="#173c58" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="70" cy="37" r="6" fill="#173c58"/>
+ <circle cx="160" cy="85" r="6" fill="#30495c"/><circle cx="280" cy="85" r="6" fill="#30495c"/><circle cx="100" cy="195" r="6" fill="#30495c"/><circle cx="220" cy="195" r="6" fill="#30495c"/>
+ <rect x="314" y="40" width="31" height="30" rx="5" fill="#a5b9ca" stroke="#30495c" stroke-width="2"/><path d="M321 42 V68 M329 42 V68 M337 42 V68" stroke="#30495c" stroke-width="2"/>
+ <rect x="90" y="250" width="140" height="36" rx="6" fill="#f7d46b" stroke="#927423" stroke-width="2"/><text x="160" y="275" text-anchor="middle" font-size="23" font-weight="700">荷</text>
+ <path d="M294 250 V166" stroke="#b92e35" stroke-width="5" marker-end="url(#up)" fill="none"/><text x="288" y="153" text-anchor="end" font-size="20" font-weight="700" fill="#b92e35">3 m</text>
+ </g></g>
+<rect x="365" y="14" width="670" height="51" rx="11" fill="#175787"/>
+<text x="385" y="49" font-size="30" font-weight="700" class="white">2　ロープの巻取り長さ</text>
+<text x="387" y="103" font-size="28" font-weight="700">荷の上昇距離 × 掛け数</text>
+<rect x="378" y="123" width="646" height="92" rx="12" fill="#fff" stroke="#9fc6e2" stroke-width="2"/>
+<text x="701" y="178" text-anchor="middle" font-size="49" font-weight="800">3 m × 4 ＝ <tspan class="answer">12 m</tspan></text>
+<text x="389" y="254" font-size="22" font-weight="600">荷が3 m上昇すると、各部分が3 mずつ短くなる。</text>
+<text x="389" y="284" font-size="19" fill="#46677f">掛け数：4　（荷を支えるロープ部分が4本）</text>
+</g><g transform="translate(25 885)"><rect width="1050" height="310" rx="18" fill="#eef6fb" stroke="#a4c8e1" stroke-width="2"/>
+<g transform="translate(0 -22) scale(.93)"><g transform="translate(15 40)">
+ <rect x="40" y="24" width="270" height="12" rx="4" fill="#7c91a6"/><path d="M160 36 V85 M280 36 V85" stroke="#7c91a6" stroke-width="7"/>
+ <path d="M100 195 V235 H220 V195 M160 235 V251" stroke="#63778a" stroke-width="8" fill="none" stroke-linejoin="round"/>
+ <circle cx="160" cy="85" r="30" fill="#f5c951" stroke="#30495c" stroke-width="3"/><circle cx="280" cy="85" r="30" fill="#f5c951" stroke="#30495c" stroke-width="3"/><circle cx="100" cy="195" r="30" fill="#f5c951" stroke="#30495c" stroke-width="3"/><circle cx="220" cy="195" r="30" fill="#f5c951" stroke="#30495c" stroke-width="3"/>
+ <path d="M70 37 V195 A30 30 0 0 0 130 195 V85 A30 30 0 0 1 190 85 V195 A30 30 0 0 0 250 195 V85 A30 30 0 0 1 280 55 H330" stroke="#173c58" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle cx="70" cy="37" r="6" fill="#173c58"/>
+ <circle cx="160" cy="85" r="6" fill="#30495c"/><circle cx="280" cy="85" r="6" fill="#30495c"/><circle cx="100" cy="195" r="6" fill="#30495c"/><circle cx="220" cy="195" r="6" fill="#30495c"/>
+ <rect x="314" y="40" width="31" height="30" rx="5" fill="#a5b9ca" stroke="#30495c" stroke-width="2"/><path d="M321 42 V68 M329 42 V68 M337 42 V68" stroke="#30495c" stroke-width="2"/>
+ <rect x="90" y="250" width="140" height="36" rx="6" fill="#f7d46b" stroke="#927423" stroke-width="2"/><text x="160" y="275" text-anchor="middle" font-size="23" font-weight="700">荷</text>
+ <path d="M294 250 V166" stroke="#b92e35" stroke-width="5" marker-end="url(#up)" fill="none"/><text x="288" y="153" text-anchor="end" font-size="20" font-weight="700" fill="#b92e35">10 m/min</text>
+ </g></g>
+<rect x="365" y="14" width="670" height="51" rx="11" fill="#175787"/>
+<text x="385" y="49" font-size="30" font-weight="700" class="white">3　荷の巻上速度</text>
+<text x="387" y="103" font-size="28" font-weight="700">ロープの巻取り速度 ÷ 掛け数</text>
+<rect x="378" y="123" width="646" height="92" rx="12" fill="#fff" stroke="#9fc6e2" stroke-width="2"/>
+<text x="701" y="178" text-anchor="middle" font-size="42" font-weight="800">40 m/min ÷ 4 ＝ <tspan class="answer">10 m/min</tspan></text>
+<text x="389" y="254" font-size="22" font-weight="600">ロープを毎分40 m巻き取ると、荷は毎分10 m上昇。</text>
+<text x="389" y="284" font-size="19" fill="#46677f">掛け数：4　（荷を支えるロープ部分が4本）</text>
+</g>
+<rect x="25" y="1210" width="1050" height="95" rx="14" fill="#142f49"/>
+<text x="550" y="1250" text-anchor="middle" font-size="31" class="white" font-weight="700">張力 → 割る　／　巻取り長さ → 掛ける</text><text x="550" y="1287" text-anchor="middle" font-size="31" class="white" font-weight="700">巻上速度 → 割る</text>
+<text x="36" y="1340" font-size="20">※ 摩擦・フックブロック・ロープの重量を無視し、静止または等速で考える理想条件。</text><text x="36" y="1367" font-size="20">※ ジブ先端は固定し、ロープは伸びないものとする。実機の作業可否は定格総荷重表等で確認。</text>
+</svg>
