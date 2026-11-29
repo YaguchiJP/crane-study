@@ -41,6 +41,8 @@ video{display:block;width:100%;max-width:360px;aspect-ratio:4/5;margin:0 auto;bo
 .poster-link span{display:block;margin-top:8px}
 .episode-special-label{color:#c62828;font-weight:750}
 .study-return-nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}.study-return-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:8px 14px;border:1px solid #bfd1e3;border-radius:10px;background:#eaf2fb;color:#1c4d77!important;text-decoration:none;font-size:14px;font-weight:700;line-height:1.5}.study-return-link:hover{background:#dceaf8}.study-return-link:focus-visible{outline:3px solid #436f98;outline-offset:3px}
+
+#episode-12-special[hidden],#special-label-12[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -164,11 +166,18 @@ video{display:block;width:100%;max-width:360px;aspect-ratio:4/5;margin:0 auto;bo
 </div>
 </details>
 <details class="episode" name="crane-lessons" id="episode-12">
-<summary><span class="episode-play" aria-hidden="true">▶</span><span class="episode-title">第12話　ロープの本数が増えると、なぜ重い荷をつれるの？</span><span class="episode-chevron" aria-hidden="true"></span></summary>
+<summary><span class="episode-play" aria-hidden="true">▶</span><span class="episode-title">第12話　ロープの本数が増えると、なぜ重い荷をつれるの？<span class="episode-special-label" id="special-label-12" hidden>【特別編：滑車とワイヤロープの計算あり】</span></span><span class="episode-chevron" aria-hidden="true"></span></summary>
 <div class="episode-body">
 <video controls playsinline preload="none" src="crane-12.mp4" aria-label="第12話 ロープの本数が増えると、なぜ重い荷をつれるの？">
 <a href="crane-12.mp4">第12話の動画を開く</a>
 </video>
+<section class="lesson-extra" id="episode-12-special" aria-labelledby="special-12-title" hidden>
+<h2 id="special-12-title">第12話 特別編｜滑車とワイヤロープの計算をマスターしよう！</h2>
+<p>張力・巻取り長さ・巻上速度の3つの計算を学びましょう。</p>
+<video controls playsinline preload="none" data-src="crane-12_sp.mp4" aria-label="第12話 特別編 滑車とワイヤロープの計算をマスターしよう！">
+<a href="crane-12_sp.mp4">特別編の動画を開く</a>
+</video>
+</section>
 </div>
 </details>
 </main>
@@ -205,6 +214,10 @@ function openLinkedEpisode() {
 
 openLinkedEpisode();
 window.addEventListener('hashchange', openLinkedEpisode);
+fetch('crane-12_sp.mp4',{method:'HEAD',cache:'no-store'}).then(response=>{
+const type=response.headers.get('content-type')||'';const size=response.headers.get('content-length');
+if(response.ok && /^(video\/mp4|application\/octet-stream)(;|$)/i.test(type) && (!size||Number(size)===5675158)){const section=document.getElementById('episode-12-special');const video=section.querySelector('video');video.src=video.dataset.src;section.hidden=false;document.getElementById('special-label-12').hidden=false;if(location.hash==='#episode-12-special')openLinkedEpisode();}
+}).catch(()=>{});
 
 
 </script>
