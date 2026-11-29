@@ -42,6 +42,7 @@ video{display:block;width:100%;max-width:360px;aspect-ratio:4/5;margin:0 auto;bo
 .episode-special-label{color:#c62828;font-weight:750}
 .study-return-nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}.study-return-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:8px 14px;border:1px solid #bfd1e3;border-radius:10px;background:#eaf2fb;color:#1c4d77!important;text-decoration:none;font-size:14px;font-weight:700;line-height:1.5}.study-return-link:hover{background:#dceaf8}.study-return-link:focus-visible{outline:3px solid #436f98;outline-offset:3px}
 
+#episode-14-special[hidden],#special-label-14[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -191,8 +192,14 @@ video{display:block;width:100%;max-width:360px;aspect-ratio:4/5;margin:0 auto;bo
 <div class="episode-body"><video controls playsinline preload="none" src="crane-13.mp4" aria-label="第13話 ワイヤロープはなぜ強くて曲がるの？"><a href="crane-13.mp4">第13話の動画を開く</a></video></div>
 </details>
 <details class="episode" name="crane-lessons" id="episode-14">
-<summary><span class="episode-play" aria-hidden="true">▶</span><span class="episode-title">第14話　こんなワイヤロープは使ってはいけない！</span><span class="episode-chevron" aria-hidden="true"></span></summary>
-<div class="episode-body"><video controls playsinline preload="none" src="crane-14.mp4" aria-label="第14話 こんなワイヤロープは使ってはいけない！"><a href="crane-14.mp4">第14話の動画を開く</a></video></div>
+<summary><span class="episode-play" aria-hidden="true">▶</span><span class="episode-title">第14話　こんなワイヤロープは使ってはいけない！<span class="episode-special-label" id="special-label-14" hidden>【特別編：使用禁止基準の計算あり】</span></span><span class="episode-chevron" aria-hidden="true"></span></summary>
+<div class="episode-body"><video controls playsinline preload="none" src="crane-14.mp4" aria-label="第14話 こんなワイヤロープは使ってはいけない！"><a href="crane-14.mp4">第14話の動画を開く</a></video>
+<section class="lesson-extra" id="episode-14-special" aria-labelledby="special-14-title" hidden>
+<h2 id="special-14-title">第14話 特別編｜ワイヤロープの使用禁止基準と計算問題</h2>
+<p>素線の切断本数と直径の減少率を計算し、使用禁止基準を確認しましょう。</p>
+<video controls playsinline preload="none" data-src="crane-14_sp.mp4" aria-label="第14話 特別編 ワイヤロープの使用禁止基準と計算問題"><a href="crane-14_sp.mp4">特別編の動画を開く</a></video>
+</section>
+</div>
 </details>
 </main>
 <script>
@@ -228,6 +235,7 @@ function openLinkedEpisode() {
 
 openLinkedEpisode();
 window.addEventListener('hashchange', openLinkedEpisode);
+fetch('crane-14_sp.mp4',{method:'HEAD',cache:'no-store'}).then(response=>{const type=response.headers.get('content-type')||'';const size=response.headers.get('content-length');if(response.ok && /^(video\/mp4|application\/octet-stream)(;|$)/i.test(type) && (!size||Number(size)===7221893)){const section=document.getElementById('episode-14-special');const video=section.querySelector('video');video.src=video.dataset.src;section.hidden=false;document.getElementById('special-label-14').hidden=false;if(location.hash==='#episode-14-special')openLinkedEpisode();}}).catch(()=>{});
 
 
 
