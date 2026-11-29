@@ -33,6 +33,12 @@ video{display:block;width:100%;max-width:360px;aspect-ratio:4/5;margin:0 auto;bo
   .lecture-header{gap:12px;padding:16px}
   .lecture-mascot{width:52px;height:52px;background-size:248px auto;background-position:-28px -74px}
 }
+.lesson-extra{border-top:1px solid #d5e4ec;margin-top:22px;padding-top:18px}
+.lesson-extra h2{font-size:clamp(17px,4.5vw,21px);line-height:1.5;margin:0 0 8px;color:#164c6a}
+.lesson-extra p{margin:0 0 12px;font-size:14px}
+.poster-link{display:block;max-width:600px;margin:12px auto 0;text-align:center;font-weight:700}
+.poster-link img{display:block;width:100%;height:auto;border:1px solid #c5d7e4;border-radius:10px}
+.poster-link span{display:block;margin-top:8px}
 </style>
 </head>
 <body>
@@ -121,6 +127,21 @@ video{display:block;width:100%;max-width:360px;aspect-ratio:4/5;margin:0 auto;bo
 <a href="crane-09.mp4">第9話の動画を開く</a>
 </video>
 <p>写真：Wikimedia Commons（<a href="https://commons.wikimedia.org/wiki/File:Crawler_crane%2C_Kobelco_(1).jpg">Cjp24</a>、<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>、トリミング・図解を追加）</p>
+<section class="lesson-extra" id="episode-09-special" aria-labelledby="special-09-title">
+<h2 id="special-09-title">第9話 特別編｜平均接地圧の計算をマスターしよう！</h2>
+<p>例題を使って、電卓で一緒に計算しましょう。</p>
+<video controls playsinline preload="none" src="crane-09_sp.mp4" aria-label="第9話 特別編 平均接地圧の計算をマスターしよう！">
+<a href="crane-09_sp.mp4">特別編の動画を開く</a>
+</video>
+</section>
+<section class="lesson-extra" aria-labelledby="poster-09-title">
+<h2 id="poster-09-title">復習ポスター｜平均接地圧の求め方</h2>
+<p>公式・例題・計算手順を確認できます。画像をタップすると原寸画像を別タブで開けます。</p>
+<a class="poster-link" href="crane-09-poster.png" target="_blank" rel="noopener" aria-label="復習ポスターを拡大表示（別タブ）">
+<img src="crane-09-poster.png" alt="平均接地圧の求め方。40 t、接地幅0.8 m、接地長さ5 m。総接地面積8 m²、重力392 kN、平均接地圧49 kPa。" loading="lazy" decoding="async">
+<span>＋ ポスターを拡大する（別タブ）</span>
+</a>
+</section>
 </div>
 </details>
 </main>
@@ -130,7 +151,7 @@ const episodes = document.querySelectorAll('details.episode');
 for (const episode of episodes) {
   episode.addEventListener('toggle', () => {
     if (!episode.open) {
-      episode.querySelector('video')?.pause();
+      episode.querySelectorAll('video').forEach(video => video.pause());
       return;
     }
     for (const other of episodes) {
@@ -139,11 +160,19 @@ for (const episode of episodes) {
   });
 }
 
+const videos = document.querySelectorAll('video');
+for (const video of videos) {
+  video.addEventListener('play', () => {
+    for (const other of videos) if (other !== video) other.pause();
+  });
+}
+
 function openLinkedEpisode() {
-  const episode = document.getElementById(location.hash.slice(1));
+  const target = document.getElementById(location.hash.slice(1));
+  const episode = target?.closest('details.episode');
   if (episode?.matches('details.episode')) {
     episode.open = true;
-    requestAnimationFrame(() => episode.scrollIntoView());
+    requestAnimationFrame(() => target.scrollIntoView());
   }
 }
 
