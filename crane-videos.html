@@ -42,7 +42,6 @@ video{display:block;width:100%;max-width:360px;aspect-ratio:4/5;margin:0 auto;bo
 .episode-special-label{color:#c62828;font-weight:750}
 .study-return-nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}.study-return-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:8px 14px;border:1px solid #bfd1e3;border-radius:10px;background:#eaf2fb;color:#1c4d77!important;text-decoration:none;font-size:14px;font-weight:700;line-height:1.5}.study-return-link:hover{background:#dceaf8}.study-return-link:focus-visible{outline:3px solid #436f98;outline-offset:3px}
 
-#episode-15[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -209,9 +208,9 @@ video{display:block;width:100%;max-width:360px;aspect-ratio:4/5;margin:0 auto;bo
 </section>
 </div>
 </details>
-<details class="episode" name="crane-lessons" id="episode-15" hidden>
+<details class="episode" name="crane-lessons" id="episode-15">
 <summary><span class="episode-play" aria-hidden="true">▶</span><span class="episode-title">第15話　ワイヤロープは何倍の強さが必要なの？</span><span class="episode-chevron" aria-hidden="true"></span></summary>
-<div class="episode-body"><video controls playsinline preload="none" data-src="crane-15.mp4" aria-label="第15話 ワイヤロープは何倍の強さが必要なの？"><a href="crane-15.mp4">第15話の動画を開く</a></video></div>
+<div class="episode-body"><video controls playsinline preload="none" src="crane-15.mp4" aria-label="第15話 ワイヤロープは何倍の強さが必要なの？"><a href="crane-15.mp4">第15話の動画を開く</a></video></div>
 </details>
 </main>
 <script>
@@ -247,7 +246,7 @@ function openLinkedEpisode() {
 
 openLinkedEpisode();
 window.addEventListener('hashchange', openLinkedEpisode);
-fetch('crane-15.mp4',{method:'HEAD',cache:'no-store'}).then(response=>{const type=response.headers.get('content-type')||'';const size=response.headers.get('content-length');if(response.ok && /^(video\/mp4|application\/octet-stream)(;|$)/i.test(type) && (!size||Number(size)===10035724)){const episode=document.getElementById('episode-15');const video=episode.querySelector('video');video.src=video.dataset.src;episode.hidden=false;if(location.hash==='#episode-15')openLinkedEpisode();}}).catch(()=>{});
+
 
 
 
