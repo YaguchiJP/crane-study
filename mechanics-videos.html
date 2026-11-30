@@ -43,16 +43,14 @@ video{display:block;width:100%;max-width:360px;max-height:75vh;margin:0 auto;bor
 .study-return-nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}.study-return-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:42px;padding:8px 14px;border:1px solid #bfd1e3;border-radius:10px;background:#eaf2fb;color:#1c4d77!important;text-decoration:none;font-size:14px;font-weight:700;line-height:1.5}.study-return-link:hover{background:#dceaf8}.study-return-link:focus-visible{outline:3px solid #436f98;outline-offset:3px}
 
 
-.mechanics-icon{position:relative;display:block;flex:none;width:56px;height:56px;border:1px solid #8cb8dc;border-radius:50%;background:#e7f3ff;color:#164f82}
-.mechanics-icon::before{content:"";position:absolute;left:18%;top:39%;width:64%;height:4px;border-radius:3px;background:currentColor;transform:rotate(-14deg)}
-.mechanics-icon::after{content:"";position:absolute;left:50%;top:47%;transform:translateX(-50%);border-left:9px solid transparent;border-right:9px solid transparent;border-bottom:14px solid currentColor}
-@media(max-width:480px){.mechanics-icon{width:44px;height:44px}}
+.mechanics-icon{display:block;flex:none;width:74px;height:74px;object-fit:contain;margin-left:auto}
+@media(max-width:480px){.mechanics-icon{width:56px;height:56px}}
 </style>
 </head>
 <body>
 <main>
 <nav class="study-return-nav" aria-label="学習ページ移動"><a href="index.html">← トップページに戻る</a></nav>
-<header class="lecture-header"><div><h1>力学</h1><p>ショート動画講座</p></div><span class="mechanics-icon" aria-hidden="true"></span></header>
+<header class="lecture-header"><div><h1>力学</h1><p>ショート動画講座</p></div><img class="mechanics-icon" src="mechanics-crane-kun.png" alt="" width="74" height="74"></header>
 <details class="episode" name="mechanics-lessons" id="episode-01" open>
 <summary><span class="episode-play" aria-hidden="true">▶</span><span class="episode-title">第1話　モーメントの計算、どこから距離を測る？</span><span class="episode-chevron" aria-hidden="true"></span></summary>
 <div class="episode-body">
