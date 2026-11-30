@@ -334,7 +334,7 @@ function startSubject(sub,shouldScroll=true){
  $('mechanicsModes').hidden=sub!=='力学';
  $('reset').disabled=false;
  document.querySelectorAll('[data-mechanics]').forEach(b=>b.classList.toggle('active',b.dataset.mechanics===mechanicsMode));
- session={kind:'subject',list:allIndexed().filter(q=>q.subject===sub&&(sub!=='力学'||q.mode===mechanicsMode)),pos:0,answers:answers,finished:false};
+ session={kind:'subject',list:allIndexed().filter(q=>q.subject===sub&&(sub!=='力学'||q.mode===mechanicsMode)),pos:0,answers:answers,drafts:{},finished:false};
  document.querySelectorAll('.subject').forEach(b=>b.classList.toggle('active',b.dataset.subject===sub));
  renderSession();if(shouldScroll)jumpToQuestions();
 }
@@ -358,7 +358,7 @@ function beginSession(kind){
  const all=allIndexed();
  const list=subjects.flatMap(sub=>shuffled(all.filter(q=>q.subject===sub&&q.mode==='exam')).slice(0,10));
  if(subjects.some(sub=>list.filter(q=>q.subject===sub).length!==10)){alert('模擬試験には各科目10問以上の本番形式問題が必要です。');return}
- session={kind:'mock',list,pos:0,answers:{},finished:false};
+ session={kind:'mock',list,pos:0,answers:{},drafts:{},finished:false};
  $('mechanicsModes').hidden=true;
  $('reset').disabled=false;
  document.querySelectorAll('.subject').forEach(b=>b.classList.toggle('active',b.id==='mock40'));
@@ -370,7 +370,7 @@ function optionReview(q, answer){
  const items=q.opts.map((opt,j)=>j===answer?'':`<li value="${j+1}"><strong>${escapeHtml(opt)}${j===q.ans?'（正答）':''}</strong><p>${escapeHtml(q.feedback[j])}</p></li>`).join('');
  return `<details class="option-review"><summary>ほかの選択肢の解説を見る</summary><ol>${items}</ol></details>`;
 }
-function questionHTML(q,n,answer,showFeedback=true){
+function questionHTML(q,n,answer,showFeedback=true,locked=answer!==undefined){
  const answered=answer!==undefined;
  const reveal=answered&&showFeedback;
  const explanation=()=>{
@@ -380,7 +380,7 @@ function questionHTML(q,n,answer,showFeedback=true){
  const choices=q.opts.map((opt,j)=>{
   const selected=answered&&j===answer;
   const state=reveal?(j===q.ans?'correct':selected?'wrong':''):'';
-  return `<button class="option ${state} ${selected?'selected':''}" data-j="${j}" aria-pressed="${selected}" ${answered?'disabled':''}>${j+1}. ${escapeHtml(opt)}${selected?'（選んだ答え）':''}</button>${reveal&&selected&&q.feedback?explanation():''}`;
+  return `<button class="option ${state} ${selected?'selected':''}" data-j="${j}" aria-pressed="${selected}" ${locked?'disabled':''}>${j+1}. ${escapeHtml(opt)}${selected?'（選んだ答え）':''}</button>${reveal&&selected&&q.feedback?explanation():''}`;
  }).join('');
  return `<article class="question"><div class="qtag">第${n+1}問 ／ ${escapeHtml(q.subject)} ／ ${q.mode==='basic'?'基礎':'本番形式'}</div><h2>${escapeHtml(q.q)}</h2>${q.diagram?`<div class="diagram">${q.diagram}</div>`:''}${choices}${reveal&&!q.feedback?explanation():''}${reveal?optionReview(q,answer):''}</article>`;
 }
@@ -392,15 +392,18 @@ function renderSession(){
  if(finished){
   const bySub=kind==='mock'?`<ul>${subjects.map(sub=>{const qs=list.filter(q=>q.subject===sub),n=qs.filter(q=>ans[q.i]===q.ans).length;return `<li>${escapeHtml(sub)}：${n}/${qs.length}問正解</li>`}).join('')}</ul>`:'';
   const wrong=list.filter(q=>ans[q.i]!==q.ans);
-  const review=kind==='mock'?list:wrong;
-  $('questions').innerHTML=`<article class="question"><h2>演習結果：${correct.length} / ${list.length}問正解</h2>${bySub}<p>間違えた問題：${wrong.length}問</p><button class="mode" id="again">もう一度挑戦</button></article>`+(review.length?`<section aria-label="復習"><h2>${kind==='mock'?'全問題の復習':'間違えた問題の復習'}</h2>${review.map(q=>questionHTML(q,list.indexOf(q),ans[q.i])).join('')}</section>`:'');
+  const review=kind==='mock'?list:[...list].filter(q=>q.mode==='exam'||wrong.includes(q));
+  $('questions').innerHTML=`<article class="question"><h2>演習結果：${correct.length} / ${list.length}問正解</h2>${bySub}<p>間違えた問題：${wrong.length}問</p><button class="mode" id="again">もう一度挑戦</button></article>`+(review.length?`<section aria-label="復習"><h2>${kind==='mock'?'全問題の復習':'問題の復習'}</h2>${review.map(q=>questionHTML(q,list.indexOf(q),ans[q.i])).join('')}</section>`:'');
   $('again').onclick=()=>kind==='mock'?beginSession('mock'):startSubject(activeSubject);return;
  }
- const q=list[pos],a=ans[q.i],isLast=pos===list.length-1;
- $('questions').innerHTML=`<div class="panel"><strong>${kind==='mock'?'本番形式40問':'科目別演習'}　${pos+1} / ${list.length}問</strong><div class="progress-bar"><span style="width:${100*(pos+1)/list.length}%"></span></div></div>`+questionHTML(q,pos,a,kind!=='mock')+`<div class="panel step-nav"><button class="mode" id="prev" ${pos===0?'disabled':''}>← 前の問題</button><button class="mode next" id="next" ${a===undefined?'disabled':''}>${isLast?'結果を見る':'次の問題 →'}</button></div><p class="notice">${kind==='mock'?'正解と解説は、全問に回答した後の結果画面で確認できます。':'回答すると解説が表示されます。確認したら「次の問題」を押してください。'}</p>`;
+ const q=list[pos],isLast=pos===list.length-1;
+ const confirmed=ans[q.i]!==undefined;
+ const canChange=(kind==='mock'||q.mode==='exam')&&!confirmed;
+ const a=canChange?session.drafts[q.i]:ans[q.i];
+ $('questions').innerHTML=`<div class="panel"><strong>${kind==='mock'?'本番形式40問':'科目別演習'}　${pos+1} / ${list.length}問</strong><div class="progress-bar"><span style="width:${100*(pos+1)/list.length}%"></span></div></div>`+questionHTML(q,pos,a,kind!=='mock'&&!canChange,confirmed)+`<div class="panel step-nav"><button class="mode" id="prev" ${pos===0?'disabled':''}>← 前の問題</button><button class="mode next" id="next" ${a===undefined?'disabled':''}>${isLast?'結果を見る':'次の問題 →'}</button></div><p class="notice">${kind==='mock'?'次へ進むまで選び直せます。正解と解説は結果画面で確認できます。':q.mode==='exam'?'次へ進むまで選び直せます。確定後は「前の問題」または結果画面で解説を確認できます。':'回答すると解説が表示されます。確認したら「次の問題」を押してください。'}</p>`;
  $('prev').onclick=()=>{session.pos--;renderSession();jumpToQuestions()};
- $('next').onclick=()=>{if(isLast){session.finished=true}else{session.pos++}renderSession();jumpToQuestions()};
- document.querySelectorAll('.option:not(:disabled)').forEach(b=>b.onclick=()=>{session.answers[q.i]=+b.dataset.j;renderSession()});
+ $('next').onclick=()=>{if(a===undefined)return;if(canChange){ans[q.i]=a;delete session.drafts[q.i]}if(isLast){session.finished=true}else{session.pos++}renderSession();jumpToQuestions()};
+ document.querySelectorAll('.option:not(:disabled)').forEach(b=>b.onclick=()=>{const target=canChange?session.drafts:ans;target[q.i]=+b.dataset.j;renderSession();if(canChange)document.querySelector('.option.selected')?.focus({preventScroll:true})});
 }
 function render(){if(session){renderSession()}else{startSubject(activeSubject)}}
 document.querySelectorAll('[data-subject]').forEach(b=>{b.querySelector('small').textContent=`${questions.filter(q=>q.subject===b.dataset.subject).length}問`;b.onclick=()=>chooseSubject(b.dataset.subject)});
