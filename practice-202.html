@@ -94,7 +94,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #b9684d!important;outline
 .explanation.explanation-correct strong{color:#155b9c!important}
 .explanation.explanation-wrong{background:#fff0f0!important;border-left:5px solid #c83e4d!important;color:#7b2630!important}
 .explanation.explanation-wrong strong{color:#b32635!important}
-.option-review{margin-top:14px}.option-review summary{cursor:pointer;font-weight:700;color:#264b71}.option-review li{margin:12px 0}.option-review p{margin:4px 0 0;line-height:1.6}/* 科目カード内の独立した復習リンク */
+.mock-controls{display:flex;gap:8px;flex-wrap:wrap}.mock-reason{margin:12px 0;padding:12px;border:1px solid #dce3eb;border-radius:12px}.reason-choice[aria-pressed="true"]{background:#dceaf8!important;border-color:#386591!important;color:#173d64!important}.reason-choice{min-height:44px}#reviewFilter{max-width:100%;font:inherit;padding:8px}#mockReview .mock-reason{margin-bottom:0}.option-review{margin-top:14px}.option-review summary{cursor:pointer;font-weight:700;color:#264b71}.option-review li{margin:12px 0}.option-review p{margin:4px 0 0;line-height:1.6}/* 科目カード内の独立した復習リンク */
 .subject-video-card{position:relative;min-width:0;display:flex;flex-direction:column;border-radius:17px}
 .subject-video-card>.subject{width:100%;flex:1;padding-bottom:65px!important;min-height:145px!important}
 .subject-video-card:nth-child(1)>.subject{border-top:5px solid #5c8cac!important}
@@ -354,11 +354,23 @@ function chooseSubject(sub){
   startSubject(sub);
  }
 }
-function beginSession(kind){
+const answerReasons=['確信','消去法','勘'];
+function chooseMockMode(){
+ session=null;
+ $('mechanicsModes').hidden=true;
+ $('reset').disabled=true;
+ $('stats').textContent='本番形式40問';
+ document.querySelectorAll('.subject').forEach(b=>b.classList.toggle('active',b.id==='mock40'));
+ $('questions').innerHTML='<article class="question"><h2>正誤をいつ確認しますか？</h2><div class="mock-controls"><button type="button" class="mode" id="mockEnd">最後にまとめて確認</button><button type="button" class="mode" id="mockEach">1問ずつ確認</button></div></article>';
+ $('mockEnd').onclick=()=>beginSession('end');
+ $('mockEach').onclick=()=>beginSession('each');
+ jumpToQuestions();
+}
+function beginSession(feedbackMode){
  const all=allIndexed();
  const list=subjects.flatMap(sub=>shuffled(all.filter(q=>q.subject===sub&&q.mode==='exam')).slice(0,10));
  if(subjects.some(sub=>list.filter(q=>q.subject===sub).length!==10)){alert('模擬試験には各科目10問以上の本番形式問題が必要です。');return}
- session={kind:'mock',list,pos:0,answers:{},drafts:{},finished:false};
+ session={kind:'mock',list,pos:0,answers:{},drafts:{},reasons:{},feedbackMode,finished:false};
  $('mechanicsModes').hidden=true;
  $('reset').disabled=false;
  document.querySelectorAll('.subject').forEach(b=>b.classList.toggle('active',b.id==='mock40'));
@@ -384,8 +396,28 @@ function questionHTML(q,n,answer,showFeedback=true,locked=answer!==undefined){
  }).join('');
  return `<article class="question"><div class="qtag">第${n+1}問 ／ ${escapeHtml(q.subject)} ／ ${q.mode==='basic'?'基礎':'本番形式'}</div><h2>${escapeHtml(q.q)}</h2>${q.diagram?`<div class="diagram">${q.diagram}</div>`:''}${choices}${reveal&&!q.feedback?explanation():''}${reveal?optionReview(q,answer):''}</article>`;
 }
+function mockReasonHTML(q,confirmed){
+ const reason=session.reasons[q.i];
+ if(confirmed)return `<p class="mock-reason">選び方：${reason??'記録なし'}</p>`;
+ return `<fieldset class="mock-reason"><legend>どうやって選んだ？（任意）</legend><div class="mock-controls">${answerReasons.map((label,i)=>`<button type="button" class="mode reason-choice" data-reason="${i}" aria-pressed="${reason===label}">${label}</button>`).join('')}</div></fieldset>`;
+}
+function renderMockReview(){
+ const {list,answers,reasons}=session;
+ const filter=$('reviewFilter').value;
+ const matches=list.filter(q=>{
+  const correct=answers[q.i]===q.ans;
+  const reason=reasons[q.i];
+  if(filter==='wrong')return !correct;
+  if(filter==='guessCorrect')return correct&&reason==='勘';
+  if(filter==='sureWrong')return !correct&&reason==='確信';
+  return filter==='all'||(reason??'記録なし')===filter;
+ });
+ $('reviewCount').textContent=`${matches.length}問`;
+ $('mockReview').innerHTML=matches.map(q=>mockReasonHTML(q,true)+questionHTML(q,list.indexOf(q),answers[q.i])).join('')||'<p>該当する問題はありません。</p>';
+}
 function renderSession(){
- const {list,pos,answers:ans,finished,kind}=session;
+ const {list,pos,answers:ans,finished,kind,feedbackMode}=session;
+ const immediate=kind==='mock'&&feedbackMode==='each';
  const done=list.filter(q=>ans[q.i]!==undefined),correct=done.filter(q=>ans[q.i]===q.ans);
  $('stats').textContent=`${kind==='mock'?'本番形式40問':(activeSubject==='力学'?'力学・'+(mechanicsMode==='basic'?'基礎':'応用'):'科目別 '+activeSubject)}｜回答 ${done.length}/${list.length}問${kind!=='mock'||finished?`・正解 ${correct.length}問`:``}`;
  $('reset').textContent='この演習を最初からやり直す';
@@ -393,26 +425,38 @@ function renderSession(){
   const bySub=kind==='mock'?`<ul>${subjects.map(sub=>{const qs=list.filter(q=>q.subject===sub),n=qs.filter(q=>ans[q.i]===q.ans).length;return `<li>${escapeHtml(sub)}：${n}/${qs.length}問正解</li>`}).join('')}</ul>`:'';
   const wrong=list.filter(q=>ans[q.i]!==q.ans);
   const review=kind==='mock'?list:[...list].filter(q=>q.mode==='exam'||wrong.includes(q));
-  $('questions').innerHTML=`<article class="question"><h2>演習結果：${correct.length} / ${list.length}問正解</h2>${bySub}<p>間違えた問題：${wrong.length}問</p><button class="mode" id="again">もう一度挑戦</button></article>`+(review.length?`<section aria-label="復習"><h2>${kind==='mock'?'全問題の復習':'問題の復習'}</h2>${review.map(q=>questionHTML(q,list.indexOf(q),ans[q.i])).join('')}</section>`:'');
-  $('again').onclick=()=>kind==='mock'?beginSession('mock'):startSubject(activeSubject);return;
+  $('questions').innerHTML=`<article class="question"><h2>演習結果：${correct.length} / ${list.length}問正解</h2>${bySub}<p>間違えた問題：${wrong.length}問</p><button class="mode" id="again">もう一度挑戦</button></article>`+(kind==='mock'?'<section class="panel" aria-label="復習"><h2>問題の振り返り</h2><label for="reviewFilter">表示する問題</label> <select id="reviewFilter"><option value="all">すべて</option><option value="wrong">間違えた問題</option><option value="guessCorrect">勘で正解した問題</option><option value="sureWrong">確信して間違えた問題</option><option>確信</option><option>消去法</option><option>勘</option><option>記録なし</option></select> <span id="reviewCount" aria-live="polite"></span><div id="mockReview"></div></section>':review.length?`<section aria-label="復習"><h2>${kind==='mock'?'全問題の復習':'問題の復習'}</h2>${review.map(q=>questionHTML(q,list.indexOf(q),ans[q.i])).join('')}</section>`:'');
+  $('again').onclick=()=>kind==='mock'?beginSession(feedbackMode):startSubject(activeSubject);
+  if(kind==='mock'){
+   $('reviewFilter').onchange=renderMockReview;
+   renderMockReview();
+  }
+  return;
  }
  const q=list[pos],isLast=pos===list.length-1;
  const confirmed=ans[q.i]!==undefined;
  const canChange=(kind==='mock'||q.mode==='exam')&&!confirmed;
  const a=canChange?session.drafts[q.i]:ans[q.i];
- $('questions').innerHTML=`<div class="panel"><strong>${kind==='mock'?'本番形式40問':'科目別演習'}　${pos+1} / ${list.length}問</strong><div class="progress-bar"><span style="width:${100*(pos+1)/list.length}%"></span></div></div>`+questionHTML(q,pos,a,kind!=='mock'&&!canChange,confirmed)+`<div class="panel step-nav"><button class="mode" id="prev" ${pos===0?'disabled':''}>← 前の問題</button><button class="mode next" id="next" ${a===undefined?'disabled':''}>${isLast?'結果を見る':'次の問題 →'}</button></div><p class="notice">${kind==='mock'?'次へ進むまで選び直せます。正解と解説は結果画面で確認できます。':q.mode==='exam'?'次へ進むまで選び直せます。確定後は「前の問題」または結果画面で解説を確認できます。':'回答すると解説が表示されます。確認したら「次の問題」を押してください。'}</p>`;
+ $('questions').innerHTML=`<div class="panel"><strong>${kind==='mock'?'本番形式40問':'科目別演習'}　${pos+1} / ${list.length}問</strong><div class="progress-bar"><span style="width:${100*(pos+1)/list.length}%"></span></div></div>`+questionHTML(q,pos,a,(kind!=='mock'||immediate)&&!canChange,confirmed)+(kind==='mock'?mockReasonHTML(q,confirmed):'')+`<div class="panel step-nav"><button class="mode" id="prev" ${pos===0?'disabled':''}>← 前の問題</button><button class="mode next" id="next" ${a===undefined?'disabled':''}>${immediate&&!confirmed?'回答を確定':isLast?'結果を見る':'次の問題 →'}</button></div><p class="notice">${kind==='mock'?(immediate?'「回答を確定」すると正誤と解説が表示されます。':'次へ進むまで選び直せます。正解と解説は結果画面で確認できます。'):q.mode==='exam'?'次へ進むまで選び直せます。確定後は「前の問題」または結果画面で解説を確認できます。':'回答すると解説が表示されます。確認したら「次の問題」を押してください。'}</p>`;
  $('prev').onclick=()=>{session.pos--;renderSession();jumpToQuestions()};
- $('next').onclick=()=>{if(a===undefined)return;if(canChange){ans[q.i]=a;delete session.drafts[q.i]}if(isLast){session.finished=true}else{session.pos++}renderSession();jumpToQuestions()};
+ $('next').onclick=()=>{if(a===undefined)return;if(canChange){ans[q.i]=a;delete session.drafts[q.i];if(immediate){renderSession();document.querySelector('.explanation')?.scrollIntoView({block:'nearest'});return}}if(isLast){session.finished=true}else{session.pos++}renderSession();jumpToQuestions()};
+ document.querySelectorAll('.reason-choice').forEach(b=>b.onclick=()=>{
+  const label=answerReasons[Number(b.dataset.reason)];
+  if(session.reasons[q.i]===label)delete session.reasons[q.i];
+  else session.reasons[q.i]=label;
+  renderSession();
+  document.querySelector(`.reason-choice[data-reason="${b.dataset.reason}"]`)?.focus({preventScroll:true});
+ });
  document.querySelectorAll('.option:not(:disabled)').forEach(b=>b.onclick=()=>{const target=canChange?session.drafts:ans;target[q.i]=+b.dataset.j;renderSession();if(canChange)document.querySelector('.option.selected')?.focus({preventScroll:true})});
 }
 function render(){if(session){renderSession()}else{startSubject(activeSubject)}}
 document.querySelectorAll('[data-subject]').forEach(b=>{b.querySelector('small').textContent=`${questions.filter(q=>q.subject===b.dataset.subject).length}問`;b.onclick=()=>chooseSubject(b.dataset.subject)});
 document.querySelectorAll('[data-mechanics]').forEach(b=>b.onclick=()=>{mechanicsMode=b.dataset.mechanics;startSubject('力学')});
-$('mock40').onclick=()=>beginSession('mock');
-$('reset').onclick=()=>{if(!session)return;if(session.kind==='mock'){beginSession('mock')}else{session.list.forEach(q=>delete answers[q.i]);startSubject(activeSubject)}};
+$('mock40').onclick=()=>chooseMockMode();
+$('reset').onclick=()=>{if(!session)return;if(session.kind==='mock'){beginSession(session.feedbackMode)}else{session.list.forEach(q=>delete answers[q.i]);startSubject(activeSubject)}};
 const pageParams=new URLSearchParams(location.search);
 if(pageParams.get('mode')==='mock'){
-  beginSession('mock');
+  chooseMockMode();
 }else{
   const requestedSubject={law:'関係法令',electric:'電気',crane:'クレーン知識'}[pageParams.get('subject')];
   startSubject(requestedSubject||activeSubject,false);
