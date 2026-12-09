@@ -404,7 +404,7 @@ function questionHTML(q,n,answer,showFeedback=true,locked=answer!==undefined){
 function mockReasonHTML(q,confirmed){
  const reason=session.reasons[q.i];
  if(confirmed)return `<p class="mock-reason">選び方：${reason??'記録なし'}</p>`;
- return `<fieldset class="mock-reason"><legend>どうやって選んだ？（任意）</legend><div class="mock-controls">${answerReasons.map((label,i)=>`<button type="button" class="mode reason-choice" data-reason="${i}" aria-pressed="${reason===label}">${label}</button>`).join('')}</div></fieldset>`;
+ return `<fieldset class="mock-reason"><legend>どうやって選んだ？（必須）</legend><div class="mock-controls">${answerReasons.map((label,i)=>`<button type="button" class="mode reason-choice" data-reason="${i}" aria-pressed="${reason===label}">${label}</button>`).join('')}</div></fieldset>`;
 }
 function renderMockReview(){
  const {list,answers,reasons}=session;
@@ -442,13 +442,13 @@ function renderSession(){
  const confirmed=ans[q.i]!==undefined;
  const canChange=(kind==='mock'||q.mode==='exam')&&!confirmed;
  const a=canChange?session.drafts[q.i]:ans[q.i];
- $('questions').innerHTML=`<div class="panel"><strong>${kind==='mock'?'本番形式40問':'科目別演習'}　${pos+1} / ${list.length}問</strong><div class="progress-bar"><span style="width:${100*(pos+1)/list.length}%"></span></div></div>`+questionHTML(q,pos,a,(kind!=='mock'||immediate)&&!canChange,confirmed)+(kind==='mock'?mockReasonHTML(q,confirmed):'')+`<div class="panel step-nav"><button class="mode" id="prev" ${pos===0?'disabled':''}>← 前の問題</button><button class="mode next" id="next" ${a===undefined?'disabled':''}>${immediate&&!confirmed?'回答を確定':isLast?'結果を見る':'次の問題 →'}</button></div><p class="notice">${kind==='mock'?(immediate?'「回答を確定」すると正誤と解説が表示されます。':'次へ進むまで選び直せます。正解と解説は結果画面で確認できます。'):q.mode==='exam'?'次へ進むまで選び直せます。確定後は「前の問題」または結果画面で解説を確認できます。':'回答すると解説が表示されます。確認したら「次の問題」を押してください。'}</p>`;
+ const needsReason=kind==='mock'&&!confirmed&&!session.reasons[q.i];
+ $('questions').innerHTML=`<div class="panel"><strong>${kind==='mock'?'本番形式40問':'科目別演習'}　${pos+1} / ${list.length}問</strong><div class="progress-bar"><span style="width:${100*(pos+1)/list.length}%"></span></div></div>`+questionHTML(q,pos,a,(kind!=='mock'||immediate)&&!canChange,confirmed)+(kind==='mock'?mockReasonHTML(q,confirmed):'')+`<div class="panel step-nav"><button class="mode" id="prev" ${pos===0?'disabled':''}>← 前の問題</button><button class="mode next" id="next" ${a===undefined||needsReason?'disabled':''}>${immediate&&!confirmed?'回答を確定':isLast?'結果を見る':'次の問題 →'}</button></div><p class="notice">${kind==='mock'?(immediate?'答えと選び方を選んでから「回答を確定」すると、正誤と解説が表示されます。':'答えと選び方を選ぶと次へ進めます。正誤と解説は結果画面で確認できます。'):q.mode==='exam'?'次へ進むまで選び直せます。確定後は「前の問題」または結果画面で解説を確認できます。':'回答すると解説が表示されます。確認したら「次の問題」を押してください。'}</p>`;
  $('prev').onclick=()=>{session.pos--;renderSession();jumpToQuestions()};
- $('next').onclick=()=>{if(a===undefined)return;if(canChange){ans[q.i]=a;delete session.drafts[q.i];if(immediate){renderSession();document.querySelector('.explanation')?.scrollIntoView({block:'nearest'});return}}if(isLast){session.finished=true}else{session.pos++}renderSession();jumpToQuestions()};
+ $('next').onclick=()=>{if(a===undefined||needsReason)return;if(canChange){ans[q.i]=a;delete session.drafts[q.i];if(immediate){renderSession();document.querySelector('.explanation')?.scrollIntoView({block:'nearest'});return}}if(isLast){session.finished=true}else{session.pos++}renderSession();jumpToQuestions()};
  document.querySelectorAll('.reason-choice').forEach(b=>b.onclick=()=>{
   const label=answerReasons[Number(b.dataset.reason)];
-  if(session.reasons[q.i]===label)delete session.reasons[q.i];
-  else session.reasons[q.i]=label;
+  session.reasons[q.i]=label;
   renderSession();
   document.querySelector(`.reason-choice[data-reason="${b.dataset.reason}"]`)?.focus({preventScroll:true});
  });
