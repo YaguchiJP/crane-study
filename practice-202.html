@@ -372,7 +372,7 @@ function chooseMockMode(){
 }
 function beginSession(feedbackMode){
  const all=allIndexed();
- const list=subjects.flatMap(sub=>shuffled(all.filter(q=>q.subject===sub&&q.mode==='exam')).slice(0,10));
+ const list=shuffled(subjects.flatMap(sub=>shuffled(all.filter(q=>q.subject===sub&&q.mode==='exam')).slice(0,10)));
  if(subjects.some(sub=>list.filter(q=>q.subject===sub).length!==10)){alert('模擬試験には各科目10問以上の本番形式問題が必要です。');return}
  $('mockModes').hidden=true;
  session={kind:'mock',list,pos:0,answers:{},drafts:{},reasons:{},feedbackMode,finished:false};
