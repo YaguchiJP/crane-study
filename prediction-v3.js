@@ -3,21 +3,21 @@ const predictionV3Questions = [
     "i": "prediction-v3-1",
     "subject": "クレーン知識",
     "mode": "exam",
-    "q": "移動式クレーンに関する用語に関する記述として、適切なものは次のうちどれか。",
+    "q": "移動式クレーンに関する用語の説明として、適切なものは次のうちどれか。",
     "opts": [
       "揚程とは、地表面からジブの先端までの鉛直距離をいう。",
       "作業半径とは、ジブの取付けピンの中心からつり荷の重心までの水平距離をいう。",
       "定格総荷重とは、定格荷重からフック等のつり具の質量を差し引いたものをいう。",
-      "ジブの傾斜角とは、ジブの中心線と水平面とのなす角をいう。",
-      "巻上速度とは、巻上ドラムに巻き取られるワイヤロープの速度をいう。"
+      "ジブの傾斜角とは、ジブ基準線と水平面とのなす角をいう。",
+      "定格速度とは、無負荷の状態で巻上げ、旋回等の作動を行う場合のそれぞれの最高の速度をいう。"
     ],
     "ans": 3,
     "feedback": [
       "つり具の上限と下限との間の鉛直距離をいう。",
       "起点は旋回中心であり、ジブの取付け位置とは限らない。",
       "定格総荷重にはフック等の質量を含む。",
-      "水平に近づくほど傾斜角は小さくなる。",
-      "つり具の上昇速度であり、掛け数によってロープ速度と異なる。"
+      "ジブフートピンの中心とジブポイントピンの中心を結ぶ線を基準にする。",
+      "定格荷重に相当する荷重の荷をつった状態での速度をいう。"
     ],
     "diagram": ""
   },
@@ -29,17 +29,17 @@ const predictionV3Questions = [
     "opts": [
       "トラッククレーンには、一般に、走行用とクレーン操作用の運転室が別々に設けられている。",
       "ラフテレーンクレーンは、走行用の運転室を下部走行体に、クレーン操作用の運転室を上部旋回体に備えている。",
-      "オールテレーンクレーンには、多軸の走行体を有するものがある。",
-      "積載形トラッククレーンは、荷台への積卸しに用いられる。",
+      "オールテレーンクレーンは、一般に、走行用の運転室とクレーン操作用の運転室とを別々に備えている。",
+      "積載形トラッククレーンには、運転室と荷台との間にクレーン装置を取り付けたものがある。",
       "クローラクレーンには、ジブを組み替えてその長さを変えるものがある。"
     ],
     "ans": 1,
     "feedback": [
       "台車側と旋回体側に分かれる。",
       "一般に上部旋回体の一つの運転室で両方の操作をする。",
-      "大型機の荷重を多くの車軸に分散する。",
-      "トラックの荷役装置として用いられる。",
-      "ラチスジブでは中間部の組合せを変えられる。"
+      "走行用は下部走行体、クレーン操作用は上部旋回体にある。",
+      "荷台への荷の積卸しにクレーン装置を使用する。",
+      "トラス（ラチス）構造のジブでは中間部の組合せを変えられる。"
     ],
     "diagram": ""
   },
@@ -49,19 +49,19 @@ const predictionV3Questions = [
     "mode": "exam",
     "q": "クローラクレーンの下部走行体に関する記述として、適切なものは次のうちどれか。",
     "opts": [
-      "トラックローラは、走行用モータの回転力を直接履帯に伝える。",
-      "キャリヤローラは、接地側の履帯を介して機体の質量を地面に伝える。",
-      "アイドラは、走行減速機の出力軸に固定された駆動輪である。",
-      "クローラシューの幅が大きいほど、接地長さ及び機体質量が同じなら、平均接地圧は大きい。",
-      "左右の履帯の進む方向を互いに逆にすることにより、その場で向きを変えることができる。"
+      "クローラクレーンの下部走行体は、走行フレームの前方に起動輪、後方に遊動輪を配置したものである。",
+      "クローラ中心距離とは、一方の走行フレームの起動輪の軸中心から遊動輪の軸中心までの距離をいう。",
+      "クローラベルトの一体型は、シューをリンクにボルトで取り付けたものである。",
+      "平均接地圧は、全装備質量に重力の加速度を乗じた値を、片側のクローラベルトの接地する面積で除して求める。",
+      "クローラクレーンには、油圧シリンダにより左右の走行フレームの間隔を変え、クローラ中心距離を変えることができるものがある。"
     ],
     "ans": 4,
     "feedback": [
-      "駆動力を伝える歯車はスプロケットである。",
-      "上側を戻る履帯を支える。",
-      "履帯を案内する遊動輪である。",
-      "接地面積が広くなるため平均圧力は下がる。",
-      "左右が逆方向に同じ速度で動くと超信地旋回となる。"
+      "前方が遊動輪、後方が起動輪である。動力を伝えるのは起動輪である。",
+      "左右のクローラベルトの幅の中心間の距離をいう。前後の車輪の間隔ではない。",
+      "ボルトでリンクに取り付けるのは組立型である。一体型はシューをピンでつなぐ。",
+      "左右のクローラベルトの接地する総面積で除する。片側だけでは面積が半分になる。",
+      "左右の走行フレームを外側に移動させると、クローラ中心距離が大きくなる。"
     ],
     "diagram": ""
   },
@@ -71,19 +71,19 @@ const predictionV3Questions = [
     "mode": "exam",
     "q": "移動式クレーンの上部旋回体に関する記述として、適切なものは次のうちどれか。",
     "opts": [
-      "旋回ベアリングは、鉛直方向の荷重だけを受ける。",
-      "カウンタウエイトは、旋回中心からの距離が小さいほど、同一質量で大きな安定モーメントを生ずる。",
-      "油圧式のスイベルジョイントは、上部旋回体が旋回しても、上下の油路を連絡することができる。",
-      "旋回ピニオンは、巻上ドラムにロープを整列させるためのものである。",
-      "旋回減速機は、入力軸より出力軸の回転速度を高める。"
+      "旋回フレームは、下部走行体に直接固定され、旋回ベアリングとともに静止している。",
+      "カウンタウエイトは、一般に、旋回フレームの前部のジブ取付け部に設けられている。",
+      "旋回装置には、油圧モータの回転を減速機を介してピニオンに伝え、リングギヤとかみ合わせて上部旋回体を旋回させるものがある。",
+      "旋回ベアリングは、上部旋回体の質量を支えるが、つり荷によるモーメントを受けることはない。",
+      "旋回装置の減速機は、油圧モータの回転数を減少させ、トルクを小さくする。"
     ],
     "ans": 2,
     "feedback": [
-      "半径方向の荷重や転倒モーメントも受ける。",
-      "距離が短いほどモーメントは小さい。",
-      "回転する部分に設けた通路を通して圧油を送る。",
-      "旋回歯車とかみ合って回転力を伝える。",
-      "回転速度を下げてトルクを大きくする。"
+      "旋回フレームは旋回ベアリングを介して下部走行体に取り付けられ、旋回する。",
+      "旋回フレームの後部に取り付け、つり荷などによる転倒を防ぐ働きをする。",
+      "ピニオンがリングギヤとかみ合って回転することにより、上部旋回体が旋回する。",
+      "ジブの先端につった荷によるモーメントも受ける。",
+      "回転数を減少させて大きなトルクを得る。"
     ],
     "diagram": ""
   },
@@ -95,7 +95,7 @@ const predictionV3Questions = [
     "opts": [
       "巻上ドラムの回転速度及びトルクが一定のとき、巻取り層数が増すほど、ロープの巻取り速度は小さくなる。",
       "ドラムのトルクが同じなら、巻取り半径が大きくなるほどロープの引張力は小さくなる。",
-      "巻上用ロープの掛け数を増すと、同じロープ速度に対するフックの巻上速度は小さくなる。",
+      "巻上用ワイヤロープの速度が一定のとき、掛け数を２倍にすると、フックを巻き上げる速度は半分になる。",
       "溝付きドラムの溝は、ロープを整然と巻き取るのに役立つ。",
       "巻上用ブレーキには、ばねの力で制動し、油圧で制動を解くものがある。"
     ],
@@ -103,7 +103,7 @@ const predictionV3Questions = [
     "feedback": [
       "有効半径が増すと１回転で巻き取る長さが増える。",
       "引張力はトルクを半径で除した値である。",
-      "各支持部分を同時に短くする必要がある。",
+      "同じ高さまで巻き上げるのに必要なロープの長さが２倍になる。",
       "隣り合うロープの位置を案内する。",
       "圧力が失われたときに制動が働く構造である。"
     ],
@@ -115,18 +115,18 @@ const predictionV3Questions = [
     "mode": "exam",
     "q": "移動式クレーンのフロントアタッチメントに関する記述として、適切でないものは次のうちどれか。",
     "opts": [
-      "箱形断面のジブには、各段を入れ子式に組み合わせたものがある。",
-      "ラチスジブは、主柱と斜材などを組み合わせた構造である。",
+      "伸縮式のジブには、油圧シリンダとワイヤロープを併用して伸縮させるものがある。",
+      "トラス（ラチス）構造のジブには、中間ジブを継ぎ足して長さを変えるものがある。",
       "ジブの起伏には、油圧シリンダを用いる方式がある。",
-      "ジブの長さを一定にして、傾斜角を３０度から６０度にすると、ジブの水平投影長さは大きくなる。",
+      "ジブの長さを一定にして、ジブの傾斜角を３０度から６０度にすると、作業半径は大きくなる。",
       "補助ジブを主ジブの先端に取り付け、主ジブだけでは届かない高さの作業に用いるものがある。"
     ],
     "ans": 3,
     "feedback": [
-      "各段が内側に収まる構造である。",
-      "格子状に組むことで軽量化できる。",
+      "油圧シリンダの動きによりワイヤロープを介して他の段も伸縮させる。",
+      "中間ジブの組合せを変えて所要の長さにする。",
       "シリンダの伸縮でジブの傾斜角を変える。",
-      "水平投影長さはジブ長さに傾斜角の余弦を乗じるので減少する。",
+      "ジブを起こすとジブの先端が旋回中心に近づくため、作業半径は小さくなる。",
       "補助ジブで揚程を拡大できる。"
     ],
     "diagram": ""
@@ -163,7 +163,7 @@ const predictionV3Questions = [
       "過負荷防止装置には、ジブの長さ及び傾斜角を検出するものがある。",
       "外れ止め装置は、玉掛け用ワイヤロープ等がフックから外れるのを防ぐ。",
       "油圧回路に設ける安全弁は、回路の圧力が設定値を超えて上昇するのを防ぐ。",
-      "水準器は、ジブの傾斜角を検出し、その角度に応じた作業半径を示すものである。"
+      "巻過防止装置は、つり荷の質量が定格荷重を超えたとき、巻上げの作動を自動的に停止させるものである。"
     ],
     "ans": 4,
     "feedback": [
@@ -171,7 +171,7 @@ const predictionV3Questions = [
       "作業条件に対応する能力を求めるためである。",
       "フックの開口部を閉じる。",
       "圧油を逃がして圧力を制限する。",
-      "水準器で確認するのは機体の水平度である。"
+      "巻過防止装置はフック等の巻上げ過ぎを防ぐ装置である。過負荷防止装置と区別する。"
     ],
     "diagram": ""
   },
@@ -179,21 +179,21 @@ const predictionV3Questions = [
     "i": "prediction-v3-9",
     "subject": "クレーン知識",
     "mode": "exam",
-    "q": "次の文中の［Ａ］から［Ｃ］までに入れる語句の組合せとして、適切なものは次のうちどれか。\n荷をつったまま旋回する場合、同じ旋回角速度であれば、作業半径が大きいほど、荷の周速度は［Ａ］。また、旋回を急に停止すると、荷は［Ｂ］により、その瞬間の円軌道の［Ｃ］方向に進もうとする。",
+    "q": "次の文中の［Ａ］から［Ｃ］までに入れる語句の組合せとして、適切なものは次のうちどれか。\n荷をつって旋回するとき、荷に働く遠心力は、作業半径が同じであれば、荷の質量に［Ａ］し、荷の速さの［Ｂ］に比例する。また、旋回を急に停止しても、荷は［Ｃ］によって運動を続けようとする。",
     "opts": [
-      "大きい　　重力　　　接線",
-      "大きい　　慣性　　　接線",
-      "小さい　　慣性　　　接線",
-      "大きい　　慣性　　　半径",
-      "小さい　　遠心力　　半径"
+      "比例　　２乗　　摩擦力",
+      "比例　　２乗　　慣性",
+      "反比例　２乗　　慣性",
+      "比例　　３乗　　慣性",
+      "反比例　３乗　　摩擦力"
     ],
     "ans": 1,
     "feedback": [
-      "重力は鉛直下向きに働く。",
-      "周速度は半径に比例し、速度の向きは接線方向である。",
-      "半径が大きいほど同じ時間に進む距離は長い。",
-      "停止直前の速度は半径に垂直である。",
-      "周速度の大小も、進もうとする向きも異なる。"
+      "摩擦力は相対的な滑りを妨げる。運動を続けようとする性質は慣性である。",
+      "遠心力は質量と速さの２乗に比例する。旋回を止めても慣性で荷は振れる。",
+      "同じ速さ、同じ作業半径で質量が２倍になると遠心力は２倍になる。",
+      "速さが２倍のとき遠心力は４倍となる。８倍にはならない。",
+      "質量に比例し、速さの２乗に比例する。最後は慣性である。"
     ],
     "diagram": ""
   },
@@ -223,21 +223,21 @@ const predictionV3Questions = [
     "i": "prediction-v3-11",
     "subject": "電気",
     "mode": "exam",
-    "q": "４サイクルディーゼルエンジンに関する記述として、適切なものは次のうちどれか。",
+    "q": "エンジンに関する記述として、適切なものは次のうちどれか。",
     "opts": [
-      "吸気行程では、燃料と空気との混合気をシリンダ内に吸い込む。",
-      "クランク軸が２回転する間に、各シリンダでは１回の膨張行程が行われる。",
-      "圧縮行程では、吸気弁を開いたまま上死点までピストンを上昇させる。",
-      "噴射された燃料は、点火プラグの火花により着火する。",
-      "排気行程では、ピストンは上死点から下死点に向かう。"
+      "ディーゼルエンジンは、シリンダ内に空気と軽油を同時に吸入し、これを圧縮する。",
+      "４サイクルエンジンでは、吸入、圧縮、燃焼、排気の１循環にクランク軸が２回転する。",
+      "直接噴射式ディーゼルエンジンは、吸入する空気を圧縮する前に燃料を噴射する。",
+      "ディーゼルエンジンでは、グロープラグの火花により燃料を燃焼させる。",
+      "４サイクルエンジンのピストンは、排気のとき、シリンダ内を下降する。"
     ],
     "ans": 1,
     "feedback": [
-      "通常、空気を吸い込み、燃料は圧縮行程の終わり頃に噴射する。",
-      "４行程でクランク軸が２回転する。",
-      "弁を閉じて空気を圧縮する。",
-      "圧縮により高温となった空気中で自着火する。",
-      "下死点から上死点に向かい排気を押し出す。"
+      "空気だけを吸入して圧縮し、高温になったところに燃料を噴射する。",
+      "ピストンが２往復する間に１回の動力を発生する。",
+      "空気を圧縮して温度を高めた後、圧縮の終わり頃に噴射する。",
+      "グロープラグは始動を容易にするために加熱するもので、火花を発生させるものではない。",
+      "ピストンが上昇して燃焼後のガスを押し出す。"
     ],
     "diagram": ""
   },
@@ -245,21 +245,21 @@ const predictionV3Questions = [
     "i": "prediction-v3-12",
     "subject": "電気",
     "mode": "exam",
-    "q": "ディーゼルエンジンの補機、装置などに関する記述として、適切なものは次のうちどれか。",
+    "q": "ディーゼルエンジンの各装置に関する記述として、適切なものは次のうちどれか。",
     "opts": [
-      "サーモスタットは、潤滑油の圧力に応じて燃料噴射量を調節する。",
-      "オルタネータは、バッテリからの電力で始動時にクランク軸を回す。",
-      "過給機のインタクーラは、吸入空気の温度を高めて密度を大きくする。",
-      "調速機は、負荷の変動に応じて燃料の供給量を調節し、回転速度の変動を抑える。",
-      "ラジエータは、排気の熱で冷却水を加熱する。"
+      "エアクリーナは、燃料中の水分やごみを取り除くためのものである。",
+      "オルタネータは、バッテリから電力を受け、始動時にクランク軸を回すものである。",
+      "噴射ノズルは、燃料を低い圧力でシリンダ内に送り込むためのものである。",
+      "ガバナは、負荷の変化に応じて燃料の噴射量を加減し、エンジンの回転数を一定に保つ働きをする。",
+      "ファンベルトの張りは、強くするほど、ファンの軸受の摩耗を少なくすることができる。"
     ],
     "ans": 3,
     "feedback": [
-      "冷却水温に応じて冷却水の通路を調節する。",
-      "始動電動機の働きであり、オルタネータは発電機である。",
-      "圧縮された空気を冷却し密度を高める。",
-      "設定した回転速度に近づける働きがある。",
-      "冷却水の熱を外気へ放出する。"
+      "吸入する空気中のごみなどを取り除く。",
+      "クランク軸を回すのはスタータである。オルタネータは発電する。",
+      "燃料を高い圧力で霧状に噴射する。",
+      "負荷が増して回転数が低下すると燃料の噴射量を増やす。",
+      "張り過ぎると軸受に大きな力が働くため、適度なたわみが必要である。"
     ],
     "diagram": ""
   },
@@ -291,19 +291,19 @@ const predictionV3Questions = [
     "mode": "exam",
     "q": "移動式クレーンの油圧駆動装置に関する記述として、適切でないものは次のうちどれか。",
     "opts": [
-      "油圧モータは、圧油のエネルギーを回転運動による機械的エネルギーに変える。",
-      "複動形油圧シリンダは、圧油によって往復両方向の運動を行わせることができる。",
-      "片ロッド形の複動シリンダでは、同じ流量の油を供給したとき、ロッドの伸び速度は縮み速度より大きい。ただし、通常の非差動回路とする。",
-      "油圧モータの押しのけ容積が一定なら、漏れを無視すると、回転速度は供給流量に比例する。",
-      "油圧シリンダの理論推力は、戻り側の圧力を零とした場合、供給圧力と受圧面積との積である。"
+      "油圧モータは、油圧ポンプから送られた圧油のエネルギーを回転運動に変えるものである。",
+      "油圧シリンダには、ピストンの両側に交互に圧油を送って、ロッドを伸縮させるものがある。",
+      "油圧ポンプは、作動油の圧力が一定の場合、吐出し量を２倍にすると、これを駆動するのに必要な動力は半分になる。ただし、効率は一定とする。",
+      "油圧モータには、ピストンの往復運動を回転運動に変えるものがある。",
+      "油圧シリンダのピストンの速度は、油の作用する面積が一定であれば、単位時間に送り込まれる油の量に比例する。ただし、油の漏れはないものとする。"
     ],
     "ans": 2,
     "feedback": [
-      "ポンプと逆向きのエネルギー変換を行う。",
-      "ピストンの両側へ交互に圧油を送る。",
-      "伸び側は受圧面積が大きく、同じ流量では遅い。",
-      "流量を１回転分の容積で割ると回転速度になる。",
-      "圧力は単位面積当たりの力である。"
+      "巻上装置や旋回装置などの駆動に用いられる。",
+      "圧油を送る側を切り換えて往復運動をさせる。",
+      "動力は圧力と単位時間当たりの吐出し量との積に比例するので２倍となる。",
+      "プランジャモータは圧油による往復運動を回転運動に変える。",
+      "油の量を２倍にすると、同じ時間にピストンが移動する距離も２倍になる。"
     ],
     "diagram": ""
   },
@@ -337,9 +337,9 @@ const predictionV3Questions = [
     "opts": [
       "油タンクには、作動油中に混入した気泡を分離する働きがある。",
       "アキュムレータは、一般に、封入した窒素ガスの体積が変化しないことを利用して圧油を蓄える。",
-      "オイルクーラは、作動油の温度上昇を抑えるために用いる。",
+      "オイルクーラーは、作動油の温度上昇を抑えるために用いる。",
       "フィルタは、作動油に混入した固形の異物を除くために用いる。",
-      "相対的に変位する二つの部分の配管には、油圧ホースが用いられる。"
+      "油圧装置の配管には、作動に伴って相互の位置が変わる部分にゴムホースを用いることがある。"
     ],
     "ans": 1,
     "feedback": [
@@ -347,7 +347,7 @@ const predictionV3Questions = [
       "窒素ガスが圧縮されて体積が減ることで油を蓄える。",
       "作動油の熱を外部へ移す。",
       "粒子を捕捉して摩耗を抑える。",
-      "可とう性があり変位に追従できる。"
+      "ゴムホースは曲がるので、配管の両端の位置が変わる部分に使用できる。"
     ],
     "diagram": ""
   },
@@ -355,7 +355,7 @@ const predictionV3Questions = [
     "i": "prediction-v3-17",
     "subject": "電気",
     "mode": "exam",
-    "q": "油圧装置の保守に関するＡからＤまでの記述について、適切なものの組合せは次のうちどれか。\nＡ　作動油の白濁は、水分の混入によって生じることがある。\nＢ　フィルタの目詰まりは、その前後の圧力差が小さくなることから判定する。\nＣ　吸込み側配管の気密不良は、ポンプの異音の原因となる。\nＤ　エンジンを停止すれば、蓄圧回路の残圧も直ちに零になる。",
+    "q": "油圧装置に関するＡからＤまでの記述のうち、適切なものの組合せは次のうちどれか。\nＡ　油タンクには、作動油を冷却する働きがある。\nＢ　リターンフィルタは、油圧ポンプの吸込み側に設ける。\nＣ　油圧ポンプの吸込み側の圧力が低くなり過ぎると、キャビテーションを生じることがある。\nＤ　アキュムレータは、油圧ポンプが停止すると同時に、蓄えた圧油を全て油タンクに戻す。",
     "opts": [
       "Ａ，Ｂ",
       "Ｂ，Ｃ",
@@ -365,11 +365,11 @@ const predictionV3Questions = [
     ],
     "ans": 2,
     "feedback": [
-      "Ｂは逆。同じ流量で目詰まりすると差圧が増す。",
-      "Ｃは正しいが、Ｂの差圧の変化が逆。",
-      "Ａは水の乳化、Ｃは吸込み側からの空気混入で説明できる。",
-      "Ｄは誤り。停止後にも蓄圧器に圧力が残り得る。",
-      "異音の原因は正しいが、停止と残圧消失は同義ではない。"
+      "Ｂが誤り。リターンフィルタは油タンクに戻る油をろ過する。",
+      "Ｃは正しいが、Ｂは戻り側と吸込み側が逆である。",
+      "Ａは油タンクから熱が逃げるため。Ｃは圧力の低下で油の中に気泡が発生するためである。",
+      "Ｄが誤り。ポンプを止めても圧油が残ることがある。",
+      "Ｃは正しいが、Ｄのように停止だけで油圧がなくなるとは限らない。"
     ],
     "diagram": ""
   },
@@ -379,17 +379,17 @@ const predictionV3Questions = [
     "mode": "exam",
     "q": "油圧装置に用いる作動油に関する記述として、適切でないものは次のうちどれか。",
     "opts": [
-      "粘度指数が大きい作動油ほど、温度の変化に対する粘度の変化が大きい。",
+      "作動油には、一般に、温度の変化に対して粘度の変化が大きいものが適している。",
       "粘度が低すぎると、機器内部の漏れが多くなる。",
-      "粘度が高すぎると、吸込み管内の流動抵抗が増す。",
+      "作動油の粘度が高すぎると、油圧ポンプが油を吸い込みにくくなる。",
       "油温が過度に高くなると、作動油の酸化が促進される。",
       "潤滑性が不足すると、しゅう動部分の摩耗が生じやすい。"
     ],
     "ans": 0,
     "feedback": [
-      "指数が大きいほど温度による粘度変化は小さい。",
+      "温度が変わっても粘度の変化が小さく、適度な粘度を保つものがよい。",
       "すき間を油が流れやすくなる。",
-      "ポンプに油が入りにくくなる。",
+      "油が流れにくくなり、吸込み側の圧力が低下する。",
       "熱によって劣化が進む。",
       "油膜による保護が不十分になる。"
     ],
@@ -399,21 +399,21 @@ const predictionV3Questions = [
     "i": "prediction-v3-19",
     "subject": "電気",
     "mode": "exam",
-    "q": "抵抗値がそれぞれ３０Ω及び６０Ωの二つの抵抗を並列に接続し、その両端に９０Ｖの直流電圧を加えたとき、回路全体に流れる電流の値は次のうちどれか。",
+    "q": "電気抵抗が２５００Ωの回路に１００Ｖの電圧をかけたとき、流れる電流の値は次のうちどれか。",
     "opts": [
-      "１Ａ",
-      "１.５Ａ",
-      "３Ａ",
-      "４.５Ａ",
-      "６Ａ"
+      "０.０４ｍＡ",
+      "０.４ｍＡ",
+      "２５ｍＡ",
+      "４０ｍＡ",
+      "４００ｍＡ"
     ],
     "ans": 3,
     "feedback": [
-      "直列とした場合の値。",
-      "６０Ω側の電流だけである。",
-      "３０Ω側の電流だけである。",
-      "９０÷３０＋９０÷６０＝４.５Ａ。",
-      "両方を３０Ωとしている。"
+      "１００÷２５００＝０.０４の単位はＡである。",
+      "０.４ｍＡは０.０００４Ａで、２５００Ωでは電圧が１Ｖになる。",
+      "１００Ｖで２５ｍＡが流れる場合、電気抵抗は４０００Ωになる。",
+      "１００÷２５００＝０.０４Ａ＝４０ｍＡ。",
+      "４００ｍＡは０.４Ａで、２５００Ωでは１０００Ｖを要する。"
     ],
     "diagram": ""
   },
@@ -425,17 +425,17 @@ const predictionV3Questions = [
     "opts": [
       "感電による障害の程度は、人体を流れる電流の大きさ及び通電時間に関係する。",
       "皮膚がぬれていると、一般に、人体の電気抵抗は小さくなる。",
-      "電流が胸部を通るときは、心臓に影響を及ぼすおそれがある。",
-      "地絡した箇所の付近では、地表の二点間に電位差が生じることがある。",
-      "特別高圧の架空電線では、ジブが電線に直接触れない限り、電線からジブへ放電することはない。"
+      "人体を流れる電流が同じでも、電流の流れる経路により、感電による障害の程度は異なる。",
+      "移動式クレーンのジブが送電線に接触したとき、つり荷に触れている者が感電することがある。",
+      "特別高圧の送電線にジブが接近しても、直接接触しなければ、放電により感電することはない。"
     ],
     "ans": 4,
     "feedback": [
       "大きさと時間がともに影響する。",
       "同じ電圧でも電流が大きくなり得る。",
-      "通電経路も重要である。",
-      "地中に電流が流れると歩幅の間にも電位差が生じ得る。",
-      "接触前でも空気の絶縁が破れて放電することがある。"
+      "体のどの部分を電流が流れるかによって影響が異なる。",
+      "ジブからワイヤロープ、つり荷を通じて人体に電流が流れるおそれがある。",
+      "送電線の電圧が高いと、接触する前に放電するおそれがある。"
     ],
     "diagram": ""
   },
@@ -470,7 +470,7 @@ const predictionV3Questions = [
       "作業を行う場合には、検査証を事業場の事務所に備え付ければ、当該移動式クレーンに備え付ける必要はない。",
       "検査証を損傷したときは、再交付の申請に損傷した検査証を添える。",
       "検査証を滅失したときは、その旨を明らかにする書面を再交付申請書に添える。",
-      "検査証の再交付の申請は、当該検査証を交付した者に対して行う。",
+      "検査証の有効期間は、性能検査の結果により、２年未満とされることがある。",
       "検査証の有効期間は、原則として２年である。"
     ],
     "ans": 0,
@@ -478,8 +478,8 @@ const predictionV3Questions = [
       "第６３条は作業に用いる当該機への備付けを求める。",
       "損傷の場合は現物を添える。",
       "滅失時の添付書面である。",
-      "第５９条が定める提出先である。",
-      "原則の期間と検査に基づく例外を区別する。"
+      "性能検査の結果により、２年に満たない期間を定めて更新することがある。",
+      "原則は２年である。性能検査の結果によって更新後の期間が変わる場合がある。"
     ],
     "diagram": ""
   },
@@ -665,17 +665,17 @@ const predictionV3Questions = [
     "mode": "exam",
     "q": "力の合成及び分解に関する記述として、適切でないものは次のうちどれか。",
     "opts": [
-      "一点に作用する二つの力の合力は、これらの力を隣り合う二辺とする平行四辺形の、その点から引いた対角線で表される。",
+      "二つの力が同一直線上で同じ向きに働く場合、合力の大きさは両力の大きさの和となる。",
       "大きさの等しい二つの力が一点に作用し、なす角が１２０度のとき、合力の大きさは一方の力の大きさに等しい。",
-      "一つの力を同一平面内の二方向に分解するとき、互いに平行でない二つの作用線の方向を指定すれば、各分力は一義的に定まる。",
+      "大きさの異なる二つの力が同一直線上で反対向きに働くとき、合力の向きは大きい方の力の向きと同じになる。",
       "一点に作用する二つの力の大きさがともに一定のとき、そのなす角が０度から１８０度まで大きくなるにつれて、合力の大きさは増す。",
       "一つの力を二つの力に分解した場合、それぞれの分力の大きさが、もとの力の大きさより大きくなることがある。"
     ],
     "ans": 3,
     "feedback": [
-      "平行四辺形の法則である。",
+      "同じ向きに働くので、両方の力を加える。",
       "各力の合力方向の成分がそれぞれ半分になる。",
-      "二方向に平行な辺で平行四辺形が定まる。",
+      "小さい方の力を差し引いた分が大きい方の力の向きに残る。",
       "同方向で最大、逆方向で最小になる。",
       "等しい二分力のなす角が１２０度を超える場合が一例。"
     ],
@@ -697,7 +697,7 @@ const predictionV3Questions = [
     "feedback": [
       "右側は１０＋９０＝１００で、左側の１２０に足りない。",
       "右側が２０＋９０＝１１０となり、左側より小さい。",
-      "支点から両端までは各３ｍ。重力加速度を両辺から消すと４０×３＝Ａ×１＋３０×３。Ａは３０㎏。",
+      "支点から両端までは各３ｍ。重力の加速度を両辺から消すと４０×３＝Ａ×１＋３０×３。Ａは３０㎏。",
       "左端と同じ質量では右が４０＋９０＝１３０となり過大。",
       "右端の腕を２ｍと誤った値。支点からは３ｍある。"
     ],
@@ -710,18 +710,18 @@ const predictionV3Questions = [
     "q": "物体の質量及び比重に関する記述として、適切でないものは次のうちどれか。",
     "opts": [
       "１㎥の水の質量を１ｔとすると、比重２.３のコンクリート２㎥の質量は４.６ｔである。",
-      "同じ質量の均質な中実の物体では、比重が大きいものほど体積が小さい。",
-      "均質な中実の丸棒の直径を２倍、長さを半分にすると、同じ材料では質量は２倍になる。",
-      "質量１ｔの物体に働く重力は、重力加速度を９.８ｍ／ｓ²とすると９.８ｋＮである。",
-      "管の材料の体積は、外径と内径の差を直径とする円の面積に管の長さを乗じて求められる。"
+      "同じ質量の物体では、比重が大きいものほど体積が小さい。",
+      "同じ体積の鋼とアルミニウムでは、鋼の方が質量が大きい。",
+      "質量１ｔの物体に働く重力は、重力の加速度を９.８ｍ／ｓ²とすると９.８ｋＮである。",
+      "同じ材質の丸棒で、直径を半分にし、長さを２倍にしたものの質量は、もとの丸棒の質量に等しい。"
     ],
     "ans": 4,
     "feedback": [
       "２.３×２＝４.６ｔ。",
-      "同じ質量では体積は密度に反比例する。",
-      "断面積４倍と長さ０.５倍の積で２倍。",
+      "同じ質量では体積は比重に反比例する。",
+      "鋼の比重は約７.８、アルミニウムは約２.７である。",
       "１０００×９.８＝９８００Ｎ。",
-      "外径と内径をそれぞれ二乗してから差を取る。"
+      "断面積が４分の１となり、長さを２倍にしても質量はもとの半分になる。"
     ],
     "diagram": ""
   },
@@ -753,18 +753,18 @@ const predictionV3Questions = [
     "mode": "exam",
     "q": "物体の運動に関する記述として、適切なものは次のうちどれか。",
     "opts": [
-      "等速円運動をする物体には、速さが一定であるから、加速度は生じない。",
-      "静止していた物体が一定の加速度で直線運動を始めたとき、初めの４秒間に進む距離は初めの２秒間に進む距離の４倍である。",
+      "物体が一定の速さで円運動をするとき、速度の向きは変化しない。",
+      "静止していた物体が一定の加速度で直線運動を始めたとき、４秒後の速度の大きさは２秒後の２倍である。",
       "一定の合力を受ける物体の加速度は、物体の質量に比例する。",
-      "等速直線運動を続ける物体には、進行方向に一定の零でない合力が働いている。",
+      "物体に外から力が働かなくなると、運動している物体は直ちに静止する。",
       "物体の速度が２倍になると、同じ質量の物体の運動エネルギーは２倍になる。"
     ],
     "ans": 1,
     "feedback": [
-      "速度の向きが変わるため中心向きに加速度が生じる。",
-      "初速零では距離は時間の二乗に比例する。",
+      "速さは一定でも、物体が進む向きは絶えず変化する。",
+      "速度の増加は加速度と時間の積であり、初めの速度が零なので時間に比例する。",
       "同じ合力では質量に反比例する。",
-      "速度が変化しないので合力は零。",
+      "慣性によって同じ速度で直線運動を続ける。",
       "速度の二乗に比例するので４倍。"
     ],
     "diagram": ""
@@ -775,19 +775,19 @@ const predictionV3Questions = [
     "mode": "exam",
     "q": "物体に働く摩擦力に関する記述として、適切でないものは次のうちどれか。",
     "opts": [
-      "水平面上の物体を水平に引いても静止している間は、他に水平力がなければ、摩擦力は引く力とつり合う。",
-      "最大静止摩擦力は、一般に、垂直抗力に比例する。",
-      "水平面上の物体に水平方向の力を加えたとき、滑り出すまでの摩擦力は、加えた力の大小にかかわらず最大静止摩擦力に等しい。",
-      "乾燥した固体面間の動摩擦係数は、一般に、静止摩擦係数より小さい。",
+      "水平な床面上に静止している物体に、床面に沿って力を加えないときは、静止摩擦力は働かない。",
+      "最大静止摩擦力は、静止摩擦係数が同じであれば、接触面に作用する垂直力に比例する。",
+      "水平な床面上の物体を床面に沿って引くとき、物体が動き出すまでの静止摩擦力は、引く力の大きさにかかわらず一定である。",
+      "運動摩擦力は、一般に、最大静止摩擦力より小さい。",
       "転がり摩擦は、一般に、滑り摩擦より小さい。"
     ],
     "ans": 2,
     "feedback": [
-      "水平方向の合力が零である。",
-      "比例定数は静止摩擦係数。",
-      "摩擦力は必要な範囲で変化し、滑り出す直前に最大となる。",
-      "動き始めた後の抵抗は一般に小さい。",
-      "車輪や転がり軸受が利用される理由である。"
+      "滑らせようとする力がなければ、それを妨げる力も生じない。",
+      "最大静止摩擦力は静止摩擦係数と垂直力の積である。",
+      "静止している間は引く力とつり合い、動き出す直前に最大となる。",
+      "同じ物体を滑らせ続ける力は、動かし始める力より一般に小さい。",
+      "重い物体の下にころを入れると、小さい力で移動できる。"
     ],
     "diagram": ""
   },
@@ -800,7 +800,7 @@ const predictionV3Questions = [
       "荷をつって静止しているとき、巻上用ワイヤロープに作用する主な荷重は圧縮荷重である。",
       "軸をねじるように作用する荷重を曲げ荷重という。",
       "荷が地切りした瞬間に急激に作用する荷重は、作用時間が短いので静荷重に分類される。",
-      "２枚の板を重ねて１本のリベットで接合し、両板を板面に沿って互いに逆向きに引くと、リベットにはせん断荷重が作用する。",
+      "２枚の鋼板を１本のボルトでつなぎ、鋼板を互いに反対の方向に板に沿って引くと、ボルトにはせん断荷重が作用する。ただし、鋼板の間の摩擦は考えない。",
       "片振り荷重とは、引張りと圧縮とが交互に繰り返される荷重をいう。"
     ],
     "ans": 3,
@@ -808,7 +808,7 @@ const predictionV3Questions = [
       "ロープは引張りを受ける。",
       "ねじり荷重である。",
       "急激に作用する荷重は動荷重に属する。",
-      "板の境界でリベットを横にずらす向きに力が働く。",
+      "鋼板の接触面に沿ってボルトを切る向きに力が働く。",
       "正負が交替するのは両振り荷重。"
     ],
     "diagram": ""
@@ -817,7 +817,7 @@ const predictionV3Questions = [
     "i": "prediction-v3-38",
     "subject": "力学",
     "mode": "exam",
-    "q": "図のように、長さ２ｍ、幅１ｍ、高さ０.５ｍのコンクリート製の直方体を、同じ長さの２本のワイヤロープで左右対称につり、静止させた。ロープ１本に作用する張力に最も近いものは次のうちどれか。ただし、つり角度は６０度、コンクリートの密度は２３００㎏／㎥、重力加速度は９.８ｍ／ｓ²とし、ロープ等の質量は考えないものとする。",
+    "q": "図のように、長さ２ｍ、幅１ｍ、高さ０.５ｍのコンクリート製の直方体を、同じ長さの２本のワイヤロープで左右対称につり、静止させた。ロープ１本に作用する張力に最も近いものは次のうちどれか。ただし、つり角度は６０度、コンクリート１㎥の質量は２.３ｔ、重力の加速度は９.８ｍ／ｓ²とし、ロープ等の質量は考えないものとする。",
     "opts": [
       "１１.３ｋＮ",
       "１３.０ｋＮ",
@@ -839,7 +839,7 @@ const predictionV3Questions = [
     "i": "prediction-v3-39",
     "subject": "力学",
     "mode": "exam",
-    "q": "直径２０㎜の鋼製の丸棒を鉛直につり、その下端に質量４８０㎏の荷をつるしたとき、丸棒に生ずる引張応力に最も近いものは次のうちどれか。ただし、重力加速度は９.８ｍ／ｓ²、円周率は３.１４とし、丸棒の質量は考えないものとする。",
+    "q": "直径２０㎜の鋼製の丸棒を鉛直につり、その下端に質量４８０㎏の荷をつるしたとき、丸棒に生ずる引張応力に最も近いものは次のうちどれか。ただし、重力の加速度は９.８ｍ／ｓ²、円周率は３.１４とし、丸棒の質量は考えないものとする。",
     "opts": [
       "１.５Ｎ／㎟",
       "３.７Ｎ／㎟",
@@ -861,22 +861,22 @@ const predictionV3Questions = [
     "i": "prediction-v3-40",
     "subject": "力学",
     "mode": "exam",
-    "q": "図のような組合せ滑車を用いて、質量２４０㎏の荷を一定の速度で０.６ｍ巻き上げるとき、ロープの端Ａを引く力及び引く長さの組合せとして、適切なものは次のうちどれか。ただし、動滑車及びその取付け枠の質量は合わせて１０㎏、重力加速度は９.８ｍ／ｓ²とする。動滑車と枠を合わせた重心は荷の取付け点の鉛直線上にあるものとし、ロープの質量及び摩擦は考えないものとする。",
+    "q": "図のような組合せ滑車を用いて質量２４０㎏の荷をつるとき、これを支えるためにワイヤロープの端Ａに加える力の値に最も近いものは次のうちどれか。ただし、重力の加速度は９.８ｍ／ｓ²とし、滑車、取付け枠及びワイヤロープの質量並びに摩擦は考えないものとする。",
     "opts": [
-      "４９０Ｎ　　　３.０ｍ",
-      "４７０.４Ｎ　　３.０ｍ",
-      "６１２.５Ｎ　　２.４ｍ",
-      "４９０Ｎ　　　２.４ｍ",
-      "４０８.３Ｎ　　３.６ｍ"
+      "４７０Ｎ",
+      "３９２Ｎ",
+      "５８８Ｎ",
+      "７８４Ｎ",
+      "１１７６Ｎ"
     ],
     "ans": 0,
     "feedback": [
-      "移動枠の固定端１本と動滑車２個の４本で支える。２５０×９.８÷５＝４９０Ｎ、０.６×５＝３ｍ。",
-      "動滑車と枠の１０㎏を含めていない。",
-      "移動枠の固定端を数えず４本とした値。",
-      "力は５本分だが、長さだけ４本分で計算している。",
-      "下向きに引く自由端まで支持本数に含めた値。"
+      "荷とともに動く２個の滑車に掛かる４本と、荷の側に端を取り付けた１本で支える。２４０×９.８÷５＝４７０.４Ｎ。",
+      "６本で割った値。端Ａにつながる下向きの１本は荷を直接支えていない。",
+      "４本で割った値。荷の側に取り付けたロープの端にも張力が働く。",
+      "３本で割った値。滑車の数ではなく、荷を支えるロープを数える。",
+      "２本で割った値。荷とともに動く滑車には、それぞれ両側の張力が働く。"
     ],
-    "diagram": "<img style=\"display:block;width:100%;max-width:500px;height:auto;margin:auto\" alt=\"ロープは移動枠の左端から定滑車と動滑車を交互に経て右端Ａへ至る\" src=\"data:image/png;base64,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\">"
+    "diagram": "<img style=\"display:block;width:100%;max-width:500px;height:auto;margin:auto\" alt=\"２４０㎏の荷をつり、ワイヤロープの一端を荷の側に固定し、他端Ａを下に引く組合せ滑車\" src=\"data:image/png;base64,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\">"
   }
 ];
