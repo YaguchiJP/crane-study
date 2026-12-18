@@ -3,13 +3,13 @@ const predictionV1Questions = [
     "i": "prediction-v1-1",
     "subject": "クレーン知識",
     "mode": "exam",
-    "q": "移動式クレーンの性能に関する記述として、適切なものはどれか。",
+    "q": "移動式クレーンの性能に関する記述として、適切なものは次のうちどれか。",
     "opts": [
       "定格総荷重からつり具の質量を差し引くと、機種のつり上げ荷重が得られる。",
       "強度で制限される範囲なら、ジブの長さが変わっても定格総荷重は変わらない。",
       "同じつり上げ荷重の機種なら、同じ作業半径における定格総荷重も等しい。",
       "同一機種でも、同じ作業半径でジブ長さが異なれば、定格総荷重が異なる場合がある。",
-      "作業半径は、ジブ基部の起伏支点からつり荷の重心を通る鉛直線までの水平距離である。"
+      "作業半径は、ジブ基部のジブフートピンの中心からつり荷の重心を通る鉛直線までの水平距離である。"
     ],
     "ans": 3,
     "feedback": [
@@ -47,21 +47,21 @@ const predictionV1Questions = [
     "i": "prediction-v1-3",
     "subject": "クレーン知識",
     "mode": "exam",
-    "q": "クローラクレーンの走行装置について、AからDのうち適切なもののみを全て挙げた組合せはどれか。\nA　起動輪は履帯に駆動力を伝える。\nB　遊動輪の役割は下部ローラと同じで、複数個で機体重量を履帯へ伝える。\nC　下部ローラは接地側の履帯に機体の荷重を伝える。\nD　履帯が過度に緩い状態では、走行中に履帯が外れるおそれがある。",
+    "q": "クローラクレーンに関する記述として、適切でないものは次のうちどれか。",
     "opts": [
-      "B、C、D",
-      "A、B、C",
-      "A、B、D",
-      "A、C",
-      "A、C、D"
+      "走行フレームの前方には遊動輪が設けられている。",
+      "左右のクローラベルトをそれぞれ油圧モータで駆動するものがある。",
+      "クローラベルトには、ゴム製のものもある。",
+      "左右の走行フレームの間隔を変えることができるものがある。",
+      "平均接地圧は、全装備質量から燃料及び冷却水の質量を除いた質量に重力の加速度を乗じ、接地する総面積で除したものである。"
     ],
     "ans": 4,
     "feedback": [
-      "Bは誤り。駆動力に関するAは適切。",
-      "Bは遊動輪と下部ローラの役割を混同している。Dも適切。",
-      "Bは誤り。下部ローラの役割を述べたCも適切。",
-      "履帯の外れに関するDも適切。",
-      "起動輪が駆動力を伝え、下部ローラが接地側へ荷重を伝える。Dも適切で、遊動輪は履帯を案内する。"
+      "後方には起動輪が配置される。",
+      "左右を別々に駆動して走行する。",
+      "鋳鋼製や鍛鋼製のものに限られない。",
+      "クローラ中心距離を変えることができる。",
+      "燃料及び冷却水を含む全装備質量を用いる。"
     ],
     "diagram": ""
   },
@@ -113,10 +113,10 @@ const predictionV1Questions = [
     "i": "prediction-v1-6",
     "subject": "クレーン知識",
     "mode": "exam",
-    "q": "ラチスジブ及び伸縮ジブに関する記述として、適切でないものはどれか。",
+    "q": "トラス（ラチス）構造のジブ及び伸縮ジブに関する記述として、適切でないものは次のうちどれか。",
     "opts": [
       "補助ジブを使用する場合は、主ジブ使用時とは異なる性能条件が適用される。",
-      "ラチスジブの長さは、機種に応じて中間ジブの組合せを変更して変える。",
+      "トラス（ラチス）構造のジブの長さは、機種に応じて中間ジブの組合せを変更して変える。",
       "ラチス構造は、部材の配置によって必要な剛性を確保しながら軽量化を図る。",
       "箱形伸縮ジブでは、同じ全長なら、各段の伸出し量の組合せにかかわらず定格総荷重は同一である。",
       "ジブ長さを変えずに傾斜角を変えることによっても、作業半径は変化する。"
@@ -135,7 +135,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-7",
     "subject": "クレーン知識",
     "mode": "exam",
-    "q": "図は、ワイヤロープを鉛直に置いたときのストランドと素線のよりの向きを模式的に示したものである。A、B及びCのより方の組合せとして、適切なものはどれか。",
+    "q": "図は、ワイヤロープを鉛直に置いたときのストランドと素線のよりの向きを模式的に示したものである。A、B及びCのより方の組合せとして、適切なものは次のうちどれか。",
     "opts": [
       "A：ラングZより B：普通Sより C：普通Zより",
       "A：普通Zより B：ラングSより C：ラングZより",
@@ -157,7 +157,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-8",
     "subject": "クレーン知識",
     "mode": "exam",
-    "q": "巻過防止装置と過負荷防止装置の機能に関する記述として、適切なものはどれか。",
+    "q": "巻過防止装置と過負荷防止装置の機能に関する記述として、適切なものは次のうちどれか。",
     "opts": [
       "荷の上昇を止めていれば、ジブを倒しても過負荷の状態には移行しない。",
       "巻過防止装置が検出するのは巻上げロープの張力であり、つり具の位置は関係しない。",
@@ -183,9 +183,9 @@ const predictionV1Questions = [
     "opts": [
       "埋戻し箇所の近くに設置するときは、表面が硬く見えても、地盤の支持力や地下の状況を確認する必要がある。",
       "左右のアウトリガーの張出し幅が異なる場合、左右の張出し幅の平均値を用いて定格総荷重表を選ぶ。",
-      "アウトリガーのフロートの下に敷板を敷けば、地盤の許容支持力を確認する必要はない。",
+      "アウトリガーの下に鉄板を敷く場合には、地盤の強度を確認する必要はない。",
       "機体を水平に設置すれば、前方、側方及び後方の定格総荷重はすべて同一になる。",
-      "作業中にフロートが沈下した場合は、つり荷を支持したままアウトリガーを操作して水平を回復するのが原則である。"
+      "作業中にアウトリガーの下端が沈下した場合は、つり荷を支持したままアウトリガーを操作して水平を回復するのが原則である。"
     ],
     "ans": 0,
     "feedback": [
@@ -201,7 +201,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-10",
     "subject": "クレーン知識",
     "mode": "exam",
-    "q": "下表は、ジブ長さ24 mにおける定格総荷重を示したものである。同じ張出し条件で作業半径8 mから9 mまで移動する。フック0.32 t及び玉掛用具0.18 tを用いるとき、両端の作業半径で許容される荷そのものの質量の上限を、張出し条件別に示した組合せはどれか。",
+    "q": "下表は、ジブ長さ24 mにおける定格総荷重を示したものである。同じ張出し条件で作業半径8 mから9 mまで移動する。フック0.32 t及び玉掛用具0.18 tを用いるとき、両端の作業半径で許容される荷そのものの質量の上限を、張出し条件別に示した組合せは次のうちどれか。",
     "opts": [
       "α 3.98 t、β 3.58 t",
       "α 4.12 t、β 3.72 t",
@@ -223,21 +223,21 @@ const predictionV1Questions = [
     "i": "prediction-v1-11",
     "subject": "電気",
     "mode": "exam",
-    "q": "一般的な4サイクルディーゼルエンジンに関する記述として、適切でないものは次のうちどれか。",
+    "q": "エンジンに関する記述として、適切でないものは次のうちどれか。",
     "opts": [
-      "吸入行程では、ピストンの下降に伴って吸気がシリンダ内に流入する。",
-      "圧縮行程の主な部分では、吸気弁及び排気弁を閉じ、あらかじめ吸入した燃料と空気の混合気を圧縮する。",
-      "圧縮行程の終わり付近では、高温の圧縮空気中に燃料を噴射する。",
-      "燃焼によって上昇したシリンダ内の圧力は、膨張行程でピストンを押し下げる。",
-      "排気行程では、ピストンの上昇に伴って燃焼ガスがシリンダ外に排出される。"
+      "ディーゼルエンジンでは、シリンダ内で空気だけを圧縮した後、燃料を噴射する。",
+      "４サイクルエンジンは、クランク軸が１回転するごとに、各シリンダで１回の動力を発生する。",
+      "ガソリンエンジンに比べて、ディーゼルエンジンの熱効率は、一般に、高い。",
+      "移動式クレーンには、直接噴射式のディーゼルエンジンが多く用いられる。",
+      "４サイクルエンジンでは、吸入、圧縮、燃焼、排気の順に作動が行われる。"
     ],
     "ans": 1,
     "feedback": [
-      "吸気弁が開き、ピストンの下降に伴って空気を吸入する。",
-      "一般的なディーゼルでは主に空気を圧縮し、高温となった空気中に燃料を噴射する。",
-      "圧縮により上昇した空気の温度を利用して着火する。",
-      "燃焼ガスの膨張がピストンを押して仕事をする。",
-      "排気弁が開いた状態で燃焼ガスを排出する。"
+      "圧縮により高温になった空気に燃料を噴射して燃焼させる。",
+      "吸入、圧縮、燃焼、排気の１循環でピストンが２往復する。",
+      "ディーゼルエンジンは空気を高い圧力まで圧縮し、一般に熱効率が高い。",
+      "燃焼室に燃料を直接噴射する方式が広く用いられる。",
+      "燃焼の前に圧縮を行い、燃焼後のガスを排出する。"
     ],
     "diagram": ""
   },
@@ -245,21 +245,21 @@ const predictionV1Questions = [
     "i": "prediction-v1-12",
     "subject": "電気",
     "mode": "exam",
-    "q": "ディーゼルエンジンの始動、充電及び冷却に関する記述として、適切なものはどれか。",
+    "q": "ディーゼルエンジンの補機、装置などに関する記述として、適切なものは次のうちどれか。",
     "opts": [
-      "オルタネータの整流器は、バッテリの直流を三相交流に変換してスタータへ供給する。",
-      "サーモスタットは、冷却水温が低いときほどラジエータへの流量を増やす。",
-      "グロープラグは、始動後も各気筒の燃料を火花により毎回点火する。",
-      "始動後に充電警告灯が点灯し続ける場合、充電回路は正常であると判断できる。",
-      "スタータは始動時にバッテリから電力を受け、始動後はオルタネータで発電した電力の一部がバッテリの充電に用いられる。"
+      "エアクリーナは、燃料に混入したごみや水分を取り除く。",
+      "オルタネータは、バッテリの電力によってクランク軸を回し、エンジンを始動させる。",
+      "グロープラグは、燃料の噴射のたびに火花を発生させて燃料に点火する。",
+      "レギュレータは、燃料の噴射量を加減してエンジンの回転数を一定に保つ。",
+      "ガバナは、負荷の変化に応じて燃料の噴射量を調整する。"
     ],
     "ans": 4,
     "feedback": [
-      "整流は発電した交流を直流に変換する。",
-      "低温時はラジエータ側への流れを抑え、暖機を促す。",
-      "冷間始動を助ける加熱装置。燃料は圧縮された空気の熱で着火する。",
-      "充電系統の異常を疑うべき状態である。",
-      "始動時と運転中の電力の流れを正しく示す。"
+      "吸入する空気を清浄にし、シリンダなどの摩耗を防ぐ。",
+      "発電した電力でバッテリを充電する。",
+      "燃焼室を暖め、燃料の着火を助ける。",
+      "回転数が変化しても電気装置に適切な電圧を供給できるようにする。",
+      "燃料の量を加減してエンジンの回転数を保つ。"
     ],
     "diagram": ""
   },
@@ -267,7 +267,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-13",
     "subject": "電気",
     "mode": "exam",
-    "q": "図のように、同じ高さにある直径3 cmのピストンAと直径8 cmのピストンBが、油で満たされた回路で連絡している。Bに油圧による上向きの力128 Nを生じさせる。さらにピストンAに、下向きの力とは逆向きに6 Nの一定抵抗力が作用するとき、Aに加える下向きの力はいくらか。油の圧縮、ピストンの質量及び他の損失は考えない。",
+    "q": "図のように、油で満たされた二つのシリンダが連絡している。ピストンＢ（直径８㎝）に１２８Ｎの力を生じさせるために、ピストンＡ（直径３㎝）に加える力の値は次のうちどれか。ただし、ピストンの下面は同一水平面上にあり、摩擦及びピストンの質量は考えないものとする。",
     "opts": [
       "54 N",
       "12 N",
@@ -275,13 +275,13 @@ const predictionV1Questions = [
       "24 N",
       "48 N"
     ],
-    "ans": 3,
+    "ans": 2,
     "feedback": [
-      "直径比で換算した48 Nに6 Nを加えている。使用する比は面積比。",
-      "必要な正味荷重18 Nから抵抗力を引いている。抵抗を上回る分を加える。",
-      "油に伝える正味荷重のみ。抵抗力6 Nが別に働く。",
-      "油に伝える力は128×(3÷8)²＝18 N。逆向きの6 Nを加え、外力は24 Nとなる。",
-      "直径比で換算した値。圧力のつり合いには断面積比を使う。"
+      "５４Ｎでは、Ｂに生ずる力は３８４Ｎとなる。",
+      "１２Ｎでは、Ｂに生ずる力は約８５Ｎとなる。",
+      "圧力は等しい。力は面積に比例するので１２８×３×３÷（８×８）＝１８Ｎ。",
+      "２４Ｎでは、Ｂに生ずる力は約１７１Ｎとなる。",
+      "直径の比をそのまま掛けた値。断面積の比を用いる。"
     ],
     "diagram": "<img loading=\"lazy\" alt=\"平底で油を共有する左右のシリンダ。細いAをFで下向きに押し、太いBには上向きに128 Nが作用する。\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAm4AAADjCAIAAACzew9rAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAaI0lEQVR4nO3deXhNd/7AcWooTWSRRDTUkigxllqnNUE8oYzYWo+oVtVUFBPFEEttVU8GZSxDO+EJahpSlLb6mGZ4zBTtlAlSLQkitaW1hUQQ2RO/z7gjvzTJTU56c78n5+T9+qPPdZeTb5N7zvt8zz333hoPAACADWroPQAAAIyNlAIAYBNSCgCATUgpAAA2IaUAANiElAIAYBNSCgCATUgpAAA2IaUVUPCQ3qMAAFQtpLQC4uPjDx48qPcoACiSkJAQFRW1fv36devWbdq0afPmzfLPAwcO3Lp1Kz8/X+/RoQohpVrJmhMaGjpgwIB79+7pPRYAKmRkZBw7dqxly5b169dftWrVrl271qxZ06dPn06dOn322Wcco0IhUqrV5cuXW7du7ejoKPukeo8FgCKyD+3n5+fu7n769OkHD1/lOX/+fJs2bby9veWC3qNDVUFKNZH1Z/369ePHj5c1asyYMdnZ2XqPCIAKsu77+/sXptRCNgI1a9bk5R4UIqWa3L17d/To0QkJCYMHD/b09Dx16pTeIwKgQsmUZmVlBQYGurm5sR1AIVKqSXR09Ny5c/Py8nbu3FmvXr158+bxMglQHVhS2qBBg3/+858XLlyIiYmRTUHz5s2XLl2ak5Oj9+hQVZDS8uXm5k6YMOE///mPXE5JSencuXPr1q1//PFHvccFwO4sKa1bt+6rr746fvz4/v37e3p6BgUFxcbGchIvCpHS8n333XcvvPCCrDlnzpw5ffr0pEmTatWqtX79er3HBcDuLCl1c3OT7UBGRsbt27e/+uor2Z+WiSlnIKIQKS2H7HguXLhw+PDh0x4JDg52dnb28/OTlUrv0QGwr1JPO4qKinrssceGDBmSm5ur49hQdZDScly5ckU6mpSUlP2I7Jm+/PLLjz/++J49e/QeHQD7KjWlhw4dki1At27d7ty5o+PYUHWQ0rLIWhQeHj5nzpxiJxn9/e9/r1ev3osvvihZ1WtsABSQdb9nz55FU5qXl7dkyRKZlYaEhPByKSxIqVWykiQkJLRv3z4iIqLoqXpyfVxcXOPGjevXr797926O8ABmJSv+xYsXW7duLbvOmzZt+vbbb/fv3z9v3jxZ/fv163fp0iW9B4iqgpRadffuXYloaGjosmXLir6BLDk5WVaqmTNnTp8+ffHixYmJiToOEoD9yEx07dq1M2bMkJV9/vz5YWFh77zzjkxJv/jii9TUVL1HhyqElAIAYBNSCgCATUgpAAA2IaUAANiElAIAYBNSCgCATUgpAAA2IaUAoMm1a9eOHDnCFyyiJFJqVX5+frY2rFqA6SUnJwcFBTVt2jQ6OppVHsWQUqsOHz4cpMGIESMuXLig92AB2FFqauro0aNdXFwkpS1atDhw4AA1RVGk1KodO3bUrFmzS5cuPa379a9//dhjj8XGxuo9WAD2cufOnQkTJjg5OS1fvvzYsWMdOnRo1aoVR3pRFCm1SlJaq1atb775Js26rVu3klLAxNLT06dPn16/fv133nknMzNTromJiZGUtmvX7sSJE3qPDlUFKbXKktLvv/++jPt8+umnpBQwq4yMjHnz5klHZ82adf/+fcuVMhk9dOhQixYtunTpUvRLTFGdkVKrSClQnWVnZy9evFg6OmnSpLt37xa9SWq6d+/eJk2a+Pn5/fDDD3qNEFUHKbWKlALVVm5u7urVq52cnMaOHVvq96nl5+d/9tlnnp6eAQEBSUlJ6keIKoWUWkVKgeopLy9v/fr1rq6uI0eOTE5OLuNuUVFRbm5uAwcOvHbtmsoRoqohpVaRUqAakulmZGSku7v7kCFDrl69WvadZfK6YcMGiW5QUNDNmzd/8Q8t9WRguVIGU8Y4OYW46iClVtkppfHx8Z988sn2h3bu3LnrIbkgP27Pnj3p6ek2DxzALyR9kpXR09Pz+eefv3z5spaH5OTk/OUvf3F2dn7ttddKPRRcNpnaxsXFRUdHF7teKr5x48b58+dLqn/88cei1bx9+/bu3bs3bdokU+eYmBhZQrHHZmZmfvnll7JJ+fjjj+WxRW86fvy4bHBk4yNbobNnz1Z0tLCGlFplp5SmpaVFREQ4OTn5+PiEh4dHPiRrS0hISMeOHS9evGjruAH8IpIrSdovOJmo8ASliRMnFjtBqWwXLlxYunSp/MRXX3216PXy0wcOHOjv79++ffsnnniiS5cuklvLTdevX3/llVeioqJ++ukn6ejvfve7rVu3FlusxDUxMXHkyJGPP/74sGHDJL2FNyUnJ69cubJhw4YffPBB0ethI1Jqlf0O8CYkJMjK071796JrnayN8+bN42xAQBfSUZnJWd7iEh8fX9GHW9424+joOGPGDO3HlmTKKNPE5s2bjxo1qvBKmebOnTv3H//4h6Tuxo0bq1atqlevnrTWcrBXQiibDtlcWO68du3aHj16ZGVllVz4/v3769SpU7t27Tlz5hTe/8HDTvft25eOVi5SapX9Uiq7os2aNSuWUllPZDeTA7yAetLRI0eOtGrVytfX9+jRoxKz3EfKfqCstoX3TEtLmzx5skwi58+fb/kwBy1kmti2bduiKb148eLmzZsLXyWVbYJsKzp16nTv3j3555QpU2SQMje13Pr+++8/99xzpf64gwcPDh06tEOHDjJdlgUWHiKWfg8fPlz+HzWOEFqQUqtUplSe5bKowveAA1DpxIkT7dq1q1GjhhTrlVdeGfWITDHLfvlz27Zto4oYMmSIg4ODTCKXLl1adCJYhpIplQfKHLfofQYPHty7d29L13fu3Ck/4s0335RyX7t2LTAwcMOGDaUuWVI6bdq0f/3rX40aNWrSpMnXX39tuV5SGhQUVO5eAiqElFpl75R27tw5Pj7+0qVL58+fj46OHjFixJ07d2wbMoAKs8wmu5fw5JNPtm7d+sqVK2U8dubMmXXr1u3SpUuxx/bt2/err77S8tNLprTk8Lp167Z69WrLP6WyoaGhUlOJ6NixY2UzZa3ZktLp06dLMiMiImSu3LVrV8upGKTUHkipVfZOqaenZ3Bw8MSJE8eNG+fn5yerHykF1JOo3L59O/XnUlJSQkJCtKTU29s7Li4utQSNB5nKTenevXv79OlTeET3wcMzeIcOHVq7dm2Zbn788cclz+C1sKS0oKAgMzNTxvmrX/1K9tclzKTUHkipVfZO6bPPPitrkexjyip3+fJlWW9JKVBFSIGkQ1pS2rJly2JvOKmQslN669at119//ciRI4XXZGVlyQz17bffjoyMlIp7eHhs27at1DeYFqZULsuegdS3Tp068+fPl+0PKa10pNQqxacdHT9+vNTT8ACoVxVSKvvZy5cv37dvX9FSSji7det248YNuVK2PJ06dfL19S31kwuLplQkJiY+88wzTk5O77777vDhw0lp5SKl/5WXl5dbgjxlNab06NGjJR9u7ajLAyspBVB16J7S7OzsjRs3RkdHF57Ka9mkvPTSS4MHDy682+7dux0cHL788suSSy6WUss1Tz75pNTUz8+PlFYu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\">"
   },
@@ -289,21 +289,21 @@ const predictionV1Questions = [
     "i": "prediction-v1-14",
     "subject": "電気",
     "mode": "exam",
-    "q": "複動油圧シリンダに同じ流量の作動油を、伸長時はヘッド側、縮小時はロッド側へそれぞれ供給する。ヘッド側とロッド側の有効面積は60 cm²及び40 cm²である。供給圧力は両動作とも同じとし、戻り側の圧力及び損失を無視する。縮小時の速度と発生する力の組合せは、伸長時に対してどれか。",
+    "q": "移動式クレーンの油圧駆動装置に関する記述として、適切なものは次のうちどれか。",
     "opts": [
-      "速度3/2倍、力2/3倍",
-      "速度3/2倍、力3/2倍",
-      "速度2/3倍、力3/2倍",
-      "速度1倍、力1倍",
-      "速度2/3倍、力2/3倍"
+      "複動型片ロッド式シリンダでは、ピストンの両側で圧油の作用する面積が異なる。",
+      "油圧モータは、回転運動を圧油のエネルギーに変える。",
+      "油圧シリンダは、主として上部旋回体を連続して回転させるために用いられる。",
+      "シリンダに送る油の量を変えても、ピストンの速度は変わらない。",
+      "油圧モータは、作動油の流れる方向を変えても、回転方向を変えることができない。"
     ],
     "ans": 0,
     "feedback": [
-      "速度は流量÷面積、発生する力は圧力×面積。縮小側の有効面積は40 cm²である。",
-      "速度は正しいが、同じ圧力なら小面積側の力は小さい。",
-      "速度も力も面積との関係が逆である。",
-      "流量と圧力が等しくても、面積が異なるため速度と力は変わる。",
-      "力の倍率は正しい。速度は面積に反比例する。"
+      "ロッドのある側はロッドの断面積だけ小さくなる。",
+      "この働きは油圧ポンプのものである。",
+      "旋回には油圧モータを用いる。",
+      "同じシリンダの同じ側では、単位時間に送る量が多いほど速く動く。",
+      "正逆両方向に回転するものがある。"
     ],
     "diagram": ""
   },
@@ -311,7 +311,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-15",
     "subject": "電気",
     "mode": "exam",
-    "q": "油圧制御弁に関するAからDまでの記述について、適切なもののみを全て挙げた組合せはどれか。Ａリリーフ弁は、圧力が設定値に達すると油を逃がし、回路の過大な圧力上昇を抑える。Ｂ方向切換弁は、作動油が流れる通路を切り換える。Ｃ流量調整弁は、通常、アクチュエータに供給する油の流量を調整することにより、作動速度を調整する。Ｄ逆止弁は、両方向の流れを同じ条件で自由に通過させる。",
+    "q": "油圧制御弁に関するAからDまでの記述について、適切なものを全て挙げた組合せは次のうちどれか。\nＡ　リリーフ弁は、圧力が設定値に達すると油を逃がし、回路の過大な圧力上昇を抑える。\nＢ　方向切換弁は、作動油が流れる通路を切り換える。\nＣ　流量調整弁は、通常、油圧シリンダに供給する油の流量を調整することにより、作動速度を調整する。\nＤ　逆止め弁は、両方向の流れを同じ条件で自由に通過させる。",
     "opts": [
       "B、C、D",
       "C、D",
@@ -323,8 +323,8 @@ const predictionV1Questions = [
     "feedback": [
       "リリーフ弁に関するAも適切で、Dは誤りである。",
       "A、Bが抜け、逆方向の流れを自由に通すとするDが含まれている。",
-      "Aは圧力、Bは流路、Cは流量を制御する記述で、いずれも適切。Dの逆止弁は逆方向の流れを止める。",
-      "Cも適切で、Dは逆止弁の働きを逆に捉えている。",
+      "Aは圧力、Bは流路、Cは流量を制御する記述で、いずれも適切。Dの逆止め弁は逆方向の流れを止める。",
+      "Cも適切で、Dは逆止め弁の働きを逆に捉えている。",
       "方向切換弁に関するBが適切で、Dは誤りである。"
     ],
     "diagram": ""
@@ -333,7 +333,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-16",
     "subject": "電気",
     "mode": "exam",
-    "q": "油圧回路の異常に関するAからDのうち、適切なもののみを全て挙げた組合せはどれか。\nA　吸込み抵抗の増大は、ポンプの吸込み側でキャビテーションが起きる原因になり得る。\nB　作動油への空気混入は、作動のむらの原因になり得る。\nC　通常のリリーフ弁は、フィルタで捕集した異物を取り除くために作動する。\nD　内部漏れの増加により、外部への漏油が見当たらなくても機器の出力や保持性能が低下し得る。",
+    "q": "油圧回路の異常に関するAからDのうち、適切なものを全て挙げた組合せは次のうちどれか。\nA　吸込み抵抗の増大は、ポンプの吸込み側でキャビテーションが起きる原因になり得る。\nB　作動油への空気混入は、作動のむらの原因になり得る。\nC　通常のリリーフ弁は、フィルタで捕集した異物を取り除くために作動する。\nD　内部漏れの増加により、外部への漏油が見当たらなくても機器の出力や保持性能が低下し得る。",
     "opts": [
       "A、B、C、D",
       "A、B、D",
@@ -355,7 +355,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-17",
     "subject": "電気",
     "mode": "exam",
-    "q": "移動式クレーンの油圧装置の保守に関するAからDまでの記述について、適切でないもののみを全て挙げた組合せはどれか。Ａポンプの異音や振動の有無は、異常の兆候を把握するための確認項目となる。Ｂ高圧ホースからの微細な漏れは、作動中のホースに素手を近づけて漏れの箇所を調べるのが適切である。Ｃ油量は、機体を水平にし、メーカー指定の姿勢・条件で確認する。Ｄフィルタの詰まりが生じても、油が通過している限り交換や点検の対象としなくてよい。",
+    "q": "移動式クレーンの油圧装置の保守に関するAからDまでの記述について、適切でないものを全て挙げた組合せは次のうちどれか。\nＡ　ポンプの異音や振動の有無は、異常の兆候を把握するための確認項目となる。\nＢ　高圧ホースからの微細な漏れは、油圧ホースに素手を近づけて漏れの箇所を調べるのが適切である。\nＣ　油量は、機体を水平にし、製造者が指定した姿勢・条件で確認する。\nＤ　フィルタの詰まりが生じても、油が通過している限り交換や点検の対象としなくてよい。",
     "opts": [
       "A、D",
       "C、D",
@@ -383,7 +383,7 @@ const predictionV1Questions = [
       "粘度が低過ぎると、機器内部で油が漏れやすくなり、容積効率を低下させることがある。",
       "低温で粘度が高過ぎると、吸込み抵抗が増してポンプに悪影響を及ぼすことがある。",
       "採取した油が乳白色を呈している場合、水分の混入などが疑われる。",
-      "粘度指数が高い油ほど、同じ温度変化に対して粘度が大きく変化する。"
+      "作動油は、温度の変化による粘度の変化が大きいものほど適している。"
     ],
     "ans": 4,
     "feedback": [
@@ -391,7 +391,7 @@ const predictionV1Questions = [
       "内部すき間を通る漏れが増え、効率が下がり得る。",
       "高粘度では吸込み抵抗が増加する。",
       "水分の混入や乳化などによる色調変化が考えられる。",
-      "高い粘度指数は、温度に対する粘度の変化が比較的小さいことを表す。"
+      "適度な粘度を保つため、温度による粘度の変化の小さいものが適している。"
     ],
     "diagram": ""
   },
@@ -399,21 +399,21 @@ const predictionV1Questions = [
     "i": "prediction-v1-19",
     "subject": "電気",
     "mode": "exam",
-    "q": "直流24 Vの電源に、12 Ωと6 Ωの抵抗を並列に接続し、この並列部に2 Ωの抵抗を直列に接続した。各抵抗の値は一定とし、電源の内部抵抗を無視する。電源電流と6 Ω抵抗の電流の組合せとして適切なものはどれか。",
+    "q": "電圧２４Ｖのバッテリに電気抵抗４８Ωの電気装置を接続したとき、この装置に流れる電流の値に最も近いものは次のうちどれか。",
     "opts": [
-      "6 A、4 A",
-      "4 A、4/3 A",
-      "4 A、8/3 A",
-      "12 A、8/3 A",
-      "4 A、4 A"
+      "0.05 A",
+      "0.2 A",
+      "0.5 A",
+      "2 A",
+      "5 A"
     ],
     "ans": 2,
     "feedback": [
-      "並列部だけに24 Vが加わるとみなしている。直列の2 Ωにも電圧降下がある。",
-      "4/3 Aは12 Ω側の枝電流。",
-      "並列部は4 Ω、全体は6 Ω。電源電流は4 A、並列部は16 Vであり、16÷6＝8/3 A。",
-      "12 Aは全体を2 Ωと扱った値。枝電流は正しい。",
-      "電源電流は正しいが、6 Ωの枝だけに全電流が流れるわけではない。"
+      "電流は電圧を電気抵抗で除して求める。２４÷４８＝０.５Ａ。 このため、0.05 Aにはならない。",
+      "電流は電圧を電気抵抗で除して求める。２４÷４８＝０.５Ａ。 このため、0.2 Aにはならない。",
+      "電流は電圧を電気抵抗で除して求める。２４÷４８＝０.５Ａ。",
+      "電流は電圧を電気抵抗で除して求める。２４÷４８＝０.５Ａ。 このため、2 Aにはならない。",
+      "電流は電圧を電気抵抗で除して求める。２４÷４８＝０.５Ａ。 このため、5 Aにはならない。"
     ],
     "diagram": ""
   },
@@ -421,7 +421,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-20",
     "subject": "電気",
     "mode": "exam",
-    "q": "感電及び電気による災害の防止に関するAからDまでの記述について、適切なもののみを全て挙げた組合せはどれか。Ａ高圧の架空電路では、ジブ等が電線に直接触れなくても、接近によって放電が生じることがある。Ｂ人体を流れる電流による傷害の程度は、電流の大きさだけで決まり、通電時間や通電経路は影響しない。Ｃ皮膚が湿っていると、乾いている場合に比べ、同一電圧の下でも人体を流れる電流が大きくなることがある。Ｄアークの熱によって人体に熱傷が生じることがある。",
+    "q": "感電及び電気による災害の防止に関するAからDまでの記述について、適切なものを全て挙げた組合せは次のうちどれか。\nＡ　高圧の送電線では、ジブ等が電線に直接触れなくても、接近によって放電が生じることがある。\nＢ　人体を流れる電流による傷害の程度は、電流の大きさだけで決まり、通電時間や通電経路は影響しない。\nＣ　皮膚が湿っていると、乾いている場合に比べ、同一電圧の下でも人体を流れる電流が大きくなることがある。\nＤ　アークの熱によって人体に熱傷が生じることがある。",
     "opts": [
       "A、C、D",
       "A、B、C",
@@ -487,7 +487,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-23",
     "subject": "関係法令",
     "mode": "exam",
-    "q": "法令上の運転資格等について、AからDのうち正しいもののみを全て挙げた組合せはどれか。ただし道路上を走行させる運転を除き、特別教育を受けた者は免許及び技能講習の資格を別に有しないものとする。\nA　つり上げ荷重0.9 tの移動式クレーンの運転業務について、事業者は労働者に当該運転の特別教育を行う。\nB　つり上げ荷重ちょうど1 tの移動式クレーンの運転には、当該運転の特別教育だけで就ける。\nC　つり上げ荷重4.9 tの移動式クレーンは、小型移動式クレーン運転技能講習修了者に運転させることができる。\nD　つり上げ荷重5 tの機械で実際につる荷が1 t未満なら、同技能講習修了者に運転させることができる。",
+    "q": "法令上の運転資格等について、AからDのうち正しいものを全て挙げた組合せは次のうちどれか。ただし道路上を走行させる運転を除き、特別教育を受けた者は免許及び技能講習の資格を別に有しないものとする。\nA　つり上げ荷重0.9 tの移動式クレーンの運転業務について、事業者は労働者に当該運転の特別教育を行う。\nB　つり上げ荷重ちょうど1 tの移動式クレーンの運転には、当該運転の特別教育だけで就ける。\nC　つり上げ荷重4.9 tの移動式クレーンは、小型移動式クレーン運転技能講習修了者に運転させることができる。\nD　つり上げ荷重5 tの機械で実際につる荷が1 t未満なら、同技能講習修了者に運転させることができる。",
     "opts": [
       "A、C",
       "A、C、D",
@@ -509,7 +509,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-24",
     "subject": "関係法令",
     "mode": "exam",
-    "q": "移動式クレーンの使用上の制限に関するAからDまでの記述について、法令上、誤っているもののみを全て挙げた組合せはどれか。Ａ作業指揮者の直接の指揮下であれば、通常の荷役作業で定格荷重を超えて使用できる。Ｂジブの傾斜角について、つり上げ荷重3 t以上の機械では、明細書に記載された範囲を超えて使用してはならない。Ｃ軟弱な地盤で転倒のおそれがある場合でも、転倒防止に必要な広さ及び強度を有する鉄板等を敷設し、その上に移動式クレーンを設置したときは、使用できる場合がある。Ｄ合図を行う者に荷を見張らせれば、運転者は荷をつったまま運転位置を離れることができる。",
+    "q": "移動式クレーンの使用上の制限に関するAからDまでの記述について、法令上、誤っているものを全て挙げた組合せは次のうちどれか。\nＡ　作業指揮者の直接の指揮下であれば、通常の荷役作業で定格荷重を超えて使用できる。\nＢ　ジブの傾斜角について、つり上げ荷重3 t以上の機械では、明細書に記載された範囲を超えて使用してはならない。\nＣ　軟弱な地盤で転倒のおそれがある場合でも、転倒防止に必要な広さ及び強度を有する鉄板等を敷設し、その上に移動式クレーンを設置したときは、使用できる場合がある。\nＤ　合図を行う者に荷を見張らせれば、運転者は荷をつったまま運転位置を離れることができる。",
     "opts": [
       "A、B",
       "B、C",
@@ -531,7 +531,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-25",
     "subject": "関係法令",
     "mode": "exam",
-    "q": "移動式クレーンの使用に関する記述として、法令上、正しいものはどれか。",
+    "q": "移動式クレーンの使用に関する記述として、法令上、正しいものは次のうちどれか。",
     "opts": [
       "つり荷を保持している間、合図者が運転席に残れば運転者は運転位置を離れることができる。",
       "事業者が定格荷重を常時知ることができるようにしなければならない者は、運転者に限られる。",
@@ -553,7 +553,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-26",
     "subject": "関係法令",
     "mode": "exam",
-    "q": "移動式クレーンにより荷をつり上げているとき、作業従事者をつり荷の下に立ち入らせることについて、次のうち、示された条件だけでクレーン等安全規則第74条の2に定める立入禁止の場面に該当するものはどれか。ただし、各肢に記載されたもの以外の禁止条件はないものとする。",
+    "q": "移動式クレーンにより荷をつり上げているとき、作業従事者をつり荷の下に立ち入らせることについて、次のうち、示された条件だけでクレーン等安全規則第74条の2に定める立入禁止の場面に該当するものは次のうちどれか。ただし、各肢に記載されたもの以外の禁止条件はないものとする。",
     "opts": [
       "つりチェーンを荷の玉掛け用アイボルトに通して掛け、動力によって荷を保持している。",
       "つりクランプ2個で異なる箇所をつかみ、動力によって荷を保持している。",
@@ -575,7 +575,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-27",
     "subject": "関係法令",
     "mode": "exam",
-    "q": "玉掛用具に関する次の状態のうち、示された条件だけで、クレーン等安全規則の定める使用禁止の基準に該当するものはどれか。",
+    "q": "玉掛用具に関する次の状態のうち、示された条件だけで、クレーン等安全規則の定める使用禁止の基準に該当するものは次のうちどれか。",
     "opts": [
       "玉掛用ワイヤロープの安全係数がちょうど6である。",
       "ワイヤロープ1よりの間におけるフィラ線を除いた素線の切断数が、当該素線数の9％である。",
@@ -597,7 +597,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-28",
     "subject": "関係法令",
     "mode": "exam",
-    "q": "定期自主検査を要する移動式クレーンについて、月次自主検査を実施した後、計画により14か月使用を休止した。休止中は年次・月次自主検査を行っていない。自主検査と点検の扱いに関する記述として、法令上、正しいものはどれか。",
+    "q": "定期自主検査を要する移動式クレーンについて、月次自主検査を実施した後、計画により14か月使用を休止した。休止中は年次・月次自主検査を行っていない。自主検査と点検の扱いに関する記述として、法令上、正しいものは次のうちどれか。",
     "opts": [
       "再使用時の自主検査の結果は記録するが、保存期間は1年である。",
       "再使用に際して、年次及び月次の自主検査に係る所定の事項を検査し、作業を行う日には作業開始前点検を行う。",
@@ -641,7 +641,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-30",
     "subject": "関係法令",
     "mode": "exam",
-    "q": "移動式クレーン運転士の免許証に関するAからDまでの記述について、法令上、正しいもののみを全て挙げた組合せはどれか。Ａ免許に係る就業制限業務に従事するときは、当該資格を証する書面を携帯する。Ｂ免許に係る業務に就いている者が免許証を紛失したときは、再交付を受ける必要がある。Ｃ免許に係る業務に就いている者が氏名を変更しても、免許証の書替えを受ける必要はない。Ｄ免許証を他人に貸与すると、免許の取消し又は効力の一時停止の対象となり得る。",
+    "q": "移動式クレーン運転士の免許証に関するAからDまでの記述について、法令上、正しいものを全て挙げた組合せは次のうちどれか。\nＡ　免許に係る就業制限業務に従事するときは、当該資格を証する書面を携帯する。\nＢ　免許に係る業務に就いている者が免許証を紛失したときは、再交付を受ける必要がある。\nＣ　免許に係る業務に就いている者が氏名を変更しても、免許証の書替えを受ける必要はない。\nＤ　免許証を他人に貸与すると、免許の取消し又は効力の一時停止の対象となり得る。",
     "opts": [
       "A、B、D",
       "A、C、D",
@@ -663,21 +663,21 @@ const predictionV1Questions = [
     "i": "prediction-v1-31",
     "subject": "力学",
     "mode": "exam",
-    "q": "点Oに東向きの力12 kN、北向きの力9 kN及び鉛直面内で南向きの水平成分6 kN、上向きの鉛直成分8 kNをもつ力が作用する。この3力をつり合わせるため点Oに加えるべき力はどれか。東西、南北及び鉛直の各方向は互いに直交する。",
+    "q": "一点に互いに直角に作用する１２ｋＮ及び９ｋＮの二つの力がある。これらの合力の大きさの値に最も近いものは次のうちどれか。",
     "opts": [
-      "東12 kN、北3 kN、上8 kN",
-      "西12 kN、南3 kN、下8 kN",
-      "西12 kN、南15 kN、下8 kN",
-      "西12 kN、南3 kN、上8 kN",
-      "西6 kN、南9 kN、下8 kN"
+      "3 kN",
+      "15 kN",
+      "18 kN",
+      "21 kN",
+      "25 kN"
     ],
     "ans": 1,
     "feedback": [
-      "これは既存の3力の合力。つり合わせる力は反対向き。",
-      "3力の成分和は東12、北9－6＝3、上8 kN。各成分を反転させる。",
-      "北9と南6を足している。反対方向の成分は差を取る。",
-      "鉛直成分も反対向きにする必要がある。",
-      "6 kNは南向きで、東西方向から差し引かない。"
+      "直角をなすので、１２×１２＋９×９＝２２５の平方根から１５ｋＮとなる。 このため、3 kNにはならない。",
+      "直角をなすので、１２×１２＋９×９＝２２５の平方根から１５ｋＮとなる。",
+      "直角をなすので、１２×１２＋９×９＝２２５の平方根から１５ｋＮとなる。 このため、18 kNにはならない。",
+      "直角をなすので、１２×１２＋９×９＝２２５の平方根から１５ｋＮとなる。 このため、21 kNにはならない。",
+      "直角をなすので、１２×１２＋９×９＝２２５の平方根から１５ｋＮとなる。 このため、25 kNにはならない。"
     ],
     "diagram": ""
   },
@@ -685,7 +685,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-32",
     "subject": "力学",
     "mode": "exam",
-    "q": "図のように、長さ4.0 m、質量20 kgの一様な棒ABを点Oで支持し、A及びBに荷をつるす。この棒が水平につり合っているとき、Bの荷の質量mはいくらか。ただし、つり具の質量は無視し、重力加速度は各物体で等しいものとする。",
+    "q": "図のように、長さ4.0 m、質量20 kgの一様な棒ABを点Oで支持し、A及びBに荷をつるす。この棒が水平につり合っているとき、Bの荷の質量mはいくらか。ただし、つり具の質量は無視し、重力の加速度は各物体で等しいものとする。",
     "opts": [
       "34 kg",
       "50 kg",
@@ -707,21 +707,21 @@ const predictionV1Questions = [
     "i": "prediction-v1-33",
     "subject": "力学",
     "mode": "exam",
-    "q": "外径0.60 m、内径0.40 m、長さ1.50 mの中空の鋼製円筒3本の総質量に最も近いものはどれか。鋼の密度は7.85 t/m³、円周率は3.14とし、端板はない。",
+    "q": "長さ３ｍ、幅２ｍ、厚さ０.２ｍの鋼板２枚の質量の合計に最も近いものは次のうちどれか。ただし、鋼１㎥の質量は７.８５ｔとする。",
     "opts": [
-      "5.55 t",
-      "1.85 t",
-      "約4.99 t",
-      "2.77 t",
-      "9.98 t"
+      "18.84 t",
+      "9.42 t",
+      "4.71 t",
+      "15.7 t",
+      "37.68 t"
     ],
     "ans": 0,
     "feedback": [
-      "断面積0.157 m²に長さ1.50 m、密度7.85 t/m³及び3本を掛ける。",
-      "中空部分を差し引いた鋼材の質量1本分。本問は3本分を問う。",
-      "中実の円柱3本分の半分に当たる。空洞は外側の断面積の半分ではなく、内径に対応する円の面積で求める。",
-      "総質量をさらに2で割った値に近い。中空部分は断面積の計算時に差し引いている。",
-      "中空部分を差し引かない3本の質量に近い。"
+      "体積は３×２×０.２×２＝２.４㎥。２.４×７.８５＝１８.８４ｔ。",
+      "体積は３×２×０.２×２＝２.４㎥。２.４×７.８５＝１８.８４ｔ。 このため、9.42 tにはならない。",
+      "体積は３×２×０.２×２＝２.４㎥。２.４×７.８５＝１８.８４ｔ。 このため、4.71 tにはならない。",
+      "体積は３×２×０.２×２＝２.４㎥。２.４×７.８５＝１８.８４ｔ。 このため、15.7 tにはならない。",
+      "体積は３×２×０.２×２＝２.４㎥。２.４×７.８５＝１８.８４ｔ。 このため、37.68 tにはならない。"
     ],
     "diagram": ""
   },
@@ -729,7 +729,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-34",
     "subject": "力学",
     "mode": "exam",
-    "q": "図のように、固体の物体が支持面上で右に傾き、底面右端Oだけで床面に接している。重心Gを通る重力の作用線はOの右側にあり、物体は一瞬静止している。Oまわりの重力のモーメントに関する記述として、適切なものはどれか。ただし、Oは滑らないものとする。",
+    "q": "図のように、固体の物体が支持面上で右に傾き、底面右端Oだけで床面に接している。重心Gを通る重力の作用線はOの右側にあり、物体は一瞬静止している。Oまわりの重力のモーメントに関する記述として、適切なものは次のうちどれか。ただし、Oは滑らないものとする。",
     "opts": [
       "重力はOの右側に作用するため、物体を元の姿勢に戻す向きのモーメントを生じる。",
       "モーメントの大きさは、重力の大きさに、OからGまでの斜めの距離を乗じて求める。",
@@ -751,21 +751,21 @@ const predictionV1Questions = [
     "i": "prediction-v1-35",
     "subject": "力学",
     "mode": "exam",
-    "q": "つり荷の中心が作業半径8 mを保って水平な円運動を行う。旋回1周に要する時間を40 sから20 sに短くしたとき、変更後の速さと、変更前に対する向心加速度の倍率の組合せはどれか。円周率は3.14とする。",
+    "q": "移動式クレーンが一定の速さで旋回し、２０秒間に１回転した。旋回中心から８ｍの位置にある点の速さの値に最も近いものは次のうちどれか。ただし、円周率は３.１４とする。",
     "opts": [
-      "約2.51 m/s、2倍",
-      "約5.02 m/s、4倍",
-      "約5.02 m/s、8倍",
-      "約1.26 m/s、2倍",
-      "約2.51 m/s、4倍"
+      "0.4 m/s",
+      "0.8 m/s",
+      "1.26 m/s",
+      "1.6 m/s",
+      "2.51 m/s"
     ],
     "ans": 4,
     "feedback": [
-      "速さは正しい。向心加速度は速さに単純比例しない。",
-      "円周を二重に数えた速さ。倍率は合っている。",
-      "速度と加速度の双方の関係が違う。半径一定、周期半減から速さ2倍・加速度4倍。",
-      "速さは変更前の値。向心加速度の倍率も2倍ではない。",
-      "速さは2×3.14×8÷20。半径一定で向心加速度は速さの二乗に比例する。"
+      "円周を１回転に要する時間で除する。２×３.１４×８÷２０≒２.５１ｍ／ｓ。 このため、0.4 m/sにはならない。",
+      "円周を１回転に要する時間で除する。２×３.１４×８÷２０≒２.５１ｍ／ｓ。 このため、0.8 m/sにはならない。",
+      "円周を１回転に要する時間で除する。２×３.１４×８÷２０≒２.５１ｍ／ｓ。 このため、1.26 m/sにはならない。",
+      "円周を１回転に要する時間で除する。２×３.１４×８÷２０≒２.５１ｍ／ｓ。 このため、1.6 m/sにはならない。",
+      "円周を１回転に要する時間で除する。２×３.１４×８÷２０≒２.５１ｍ／ｓ。"
     ],
     "diagram": ""
   },
@@ -773,7 +773,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-36",
     "subject": "力学",
     "mode": "exam",
-    "q": "水平床上の物体の重力の大きさが600 Nである。この物体を水平方向に押す力を徐々に増加させて動かす。静止摩擦係数は0.40、運動摩擦係数は0.25である。動き始める直前と、動き始めた直後に同じ大きさの力を加え続けたときの、水平方向の合力の組合せとして適切なものはどれか。",
+    "q": "水平床上の物体の重力の大きさが600 Nである。この物体を水平方向に押す力を徐々に増加させて動かす。静止摩擦係数は0.40、運動摩擦係数は0.25である。動き始める直前と、動き始めた直後に同じ大きさの力を加え続けたときの、水平方向の合力の組合せとして適切なものは次のうちどれか。",
     "opts": [
       "直前240 N、直後90 N",
       "直前240 N、直後150 N",
@@ -817,7 +817,7 @@ const predictionV1Questions = [
     "i": "prediction-v1-38",
     "subject": "力学",
     "mode": "exam",
-    "q": "直径0.80 m、高さ0.60 mの中実の円柱を同じ長さの2本のワイヤロープで左右対称につる。材料の密度は7.20 t/m³、つり金具の総質量は0.20 tであり、この金具はつり荷とともにロープで支持される。ロープのなす角は120°である。ロープ1本の張力に最も近いものはどれか。円周率は3.14、重力加速度は9.8 m/s²、ロープの質量は無視する。",
+    "q": "直径0.80 m、高さ0.60 mの中実の円柱を同じ長さの2本のワイヤロープで左右対称につる。材料の密度は7.20 t/m³、つり金具の総質量は0.20 tであり、この金具はつり荷とともにロープで支持される。ロープのなす角は120°である。ロープ1本の張力に最も近いものは次のうちどれか。円周率は3.14、重力の加速度は9.8 m/s²、ロープの質量は無視する。",
     "opts": [
       "約23.2 kN",
       "約46.5 kN",
@@ -827,7 +827,7 @@ const predictionV1Questions = [
     ],
     "ans": 0,
     "feedback": [
-      "質量は3.14×0.40²×0.60×7.20＋0.20\u00002.370 t。鉛直成分の和は2T cos60°＝Tで、T\u000023.2 kN。",
+      "円柱の質量は３.１４×０.４０²×０.６０×７.２０≒２.１７ｔ。金具を含めて約２.３７ｔ。２本の張力の鉛直成分の和は２Ｔ×ｃｏｓ６０°＝Ｔ。よってＴ≒２３.２ｋＮ。",
       "全重量をcos60°だけで割った値。2本分の鉛直成分を合算する。",
       "全重量の半分の値。各ロープが負担する鉛直成分に相当する。",
       "鉛直成分に cos30° を使った値。ロープが鉛直となす角は60°である。",
@@ -839,21 +839,21 @@ const predictionV1Questions = [
     "i": "prediction-v1-39",
     "subject": "力学",
     "mode": "exam",
-    "q": "同じ材質の中実丸棒A及びBが軸方向に引っ張られている。Aの直径は20 mm、Bの直径は30 mmであり、Aに作用する荷重は32 kN、Bに作用する荷重は48 kNである。Aの平均引張応力をBの平均引張応力で割った値はいくらか。",
+    "q": "断面積が４００㎟の鋼材に３２ｋＮの引張荷重が作用するとき、鋼材に生ずる引張応力の値に最も近いものは次のうちどれか。",
     "opts": [
-      "2.25",
-      "3.38",
-      "1.50",
-      "0.67",
-      "1.00"
+      "0.08 N/mm²",
+      "8 N/mm²",
+      "80 N/mm²",
+      "125 N/mm²",
+      "800 N/mm²"
     ],
     "ans": 2,
     "feedback": [
-      "断面積の比のみ。荷重比も反映する。",
-      "断面積の比に荷重の逆比を掛けている。",
-      "応力は荷重÷断面積。比は(32÷48)×(30÷20)²＝1.50。",
-      "荷重の比のみ。断面積が異なる。",
-      "断面積が直径に比例すると考えた場合の値。断面積は直径の二乗に比例する。"
+      "３２ｋＮは３２０００Ｎである。３２０００÷４００＝８０Ｎ／㎟。 このため、0.08 N/mm²にはならない。",
+      "３２ｋＮは３２０００Ｎである。３２０００÷４００＝８０Ｎ／㎟。 このため、8 N/mm²にはならない。",
+      "３２ｋＮは３２０００Ｎである。３２０００÷４００＝８０Ｎ／㎟。",
+      "３２ｋＮは３２０００Ｎである。３２０００÷４００＝８０Ｎ／㎟。 このため、125 N/mm²にはならない。",
+      "３２ｋＮは３２０００Ｎである。３２０００÷４００＝８０Ｎ／㎟。 このため、800 N/mm²にはならない。"
     ],
     "diagram": ""
   },
@@ -861,22 +861,29 @@ const predictionV1Questions = [
     "i": "prediction-v1-40",
     "subject": "力学",
     "mode": "exam",
-    "q": "図（1）から（5）の滑車装置を用い、質量mの荷を鉛直に距離hだけ一定の速さでつり上げる。各図の下に示した、自由端に加える力Fと自由端を引く距離sの組合せのうち、適切でないものはどれか。ただし、gは重力加速度とし、滑車とロープの質量、摩擦及びロープの伸びは考えない。荷を支持するロープ部分は鉛直とし、●はロープ端の固定点とする。",
+    "q": "図（１）から（５）のような滑車を用いて、質量ｍの荷をつり上げるとき、荷を支えるために必要な力Ｆを求める式として、適切でないものは次のうちどれか。ただし、ｇは重力の加速度とし、滑車及びワイヤロープの質量並びに摩擦は考えないものとする。",
     "opts": [
-      "F＝mg/3、s＝3h",
-      "F＝mg/5、s＝5h",
-      "F＝mg、s＝h",
-      "F＝mg/4、s＝2h",
-      "F＝mg/2、s＝2h"
+      "F＝mg/3",
+      "F＝mg/5",
+      "F＝mg",
+      "F＝mg/2",
+      "F＝mg/2"
     ],
     "ans": 3,
     "feedback": [
-      "動滑車枠に固定した端の1本と動滑車を回る2本が支持する。枠がh上がると3区間がそれぞれh短くなる。",
-      "同じ枠の動滑車2個の両側4本に、枠に固定した端の1本を加えて5本で支持する。自由端は5h引く。",
-      "固定滑車のみで力の向きが変わる。荷は1本で支持され、自由端と荷の移動距離の大きさは等しい。",
-      "動滑車2個は同じ枠にあり、4本が支持するので力の式は正しい。枠がh上がると4区間がそれぞれh短くなるため、s＝4hが正しい。",
-      "天井側に固定した端から動滑車に掛かる2本が支持する。2区間がhずつ短くなるので自由端は2h引く。"
+      "荷の側に固定された１本と、滑車の両側の２本で支える。",
+      "荷とともに動く滑車２個に掛かる４本と、枠に固定した１本で支える。",
+      "上の滑車は引く方向を変えるだけなのでＦ＝ｍｇとなる。",
+      "４本で荷を支えるので４Ｆ＝ｍｇ。正しい式はＦ＝ｍｇ／４である。",
+      "荷とともに動く滑車の両側の２本で荷を支える。"
     ],
-    "diagram": "<ol class=\"prediction-figures\"><li><img loading=\"lazy\" alt=\"選択肢1の滑車図\" src=\"data:image/png;base64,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\"></li><li><img loading=\"lazy\" alt=\"選択肢2の滑車図\" src=\"data:image/png;base64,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\"></li><li><img loading=\"lazy\" alt=\"選択肢3の滑車図\" src=\"data:image/png;base64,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\"></li><li><img loading=\"lazy\" alt=\"選択肢4の滑車図\" src=\"data:image/png;base64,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\"></li><li><img loading=\"lazy\" alt=\"選択肢5の滑車図\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAL0AAACvCAIAAAAnq0j3AAAACXBIWXMAAA7EAAAOxAGVKw4bAAALjUlEQVR4nO3dd0xT3R/HcVcUoWpQIwpqGAqSuBCTR2NU4mLjFjVqNC4QjAJ/GEAlDghOHGgEjX+AcSQsBaPR1GgciJOAGBw4cYBAWwUq+/f9AQ+pxwd6eluFe/t5/dVcbm8v8M6557SUdmoA0F2n9j4BECV0A0KgGxAC3YAQ6AaEQDcgBLoBIdANCIFuQAh0A0KgGxAC3YAQ6AaEkEI3P3/+VCqVFRUV9fX17X0uxkL03eTn5y9ZssTGxmbGjBnXr19HOn9Hx+2mqqqqTJvCwkJPT8/OnTt3amRvb5+Tk6P1Xn8HjX/t/SP8gzpuN3K53Fmb0aNHd+/evdO/unTpQulovdffsWfPnvb+Ef5BHbebt2/fntImJibG0tKypRtTU9Pw8HCt92rD+vXr3d3d9TlCi3v37rX3j/AP6rjd8Kitrd27d69MJqNoaOBZtmxZeXm5Pgc8f/78li1bDHV6EibubhoaF1NxcXEmJiYBAQEKhULPo6EbTqLvhmRlZfXu3fvYsWP6HwrdcEI3v0A3nNDNL9ANJ3TzC3TDCd38At1wQjf/R4uyV69eJScnr1y5cvr06WfPns3NzdVzSS9txt5NbW3tnTt3fH19BwwY0L179169etGh6EafPn1mzZqVlpZGSRn8hCXAqLtRq9XR0dH9+vUbNGjQ6tWrk5KSHj169Pjx48uXL4eEhNjZ2clksg0bNpSUlPyJ0xY14+2GBpJt27b17NnTy8vr6dOnNPBofrW+vv7Nmzd+fn5mZmbLly9XKpUGPWXRM9JuKIsLFy7QVWnp0qXFxcWt7VZRUREeHk7p7Nq1q66uzhAnKxFG2g214uzsPHLkyA8fPrS9J400s2fPtrS0zMvL0+80JcVIu6HBxtTUND4+nmfnmzdv0kQnIiJC4PlJkTF2Q1MZf3//IUOGvHv3jvlSXSNmo0qlmjhx4uTJk6X9p1g6McZu6Nc/bdq0CRMmVFVVaW5XKBTr1q2bN2/e69evNbfTZGjVqlW2trafPn0y2EmLnDF28/37d5rceHp61tTUaG6/f/++iYlJ165dT5w4wdwlKCiI1uq0wjLMGYufkXbj5OTk4eHBdEOT5QULFri4uOTm5jJ32bRp08CBA9FNC+PtZtKkSUw3DY1P6qjV6t/fFLFmzRp0o8l4u7G2ti4sLOTZ/8ePHzQIoRtNxtuNmZlZVFSU1mfzaOxJSUkxNzdHN5qMt5vx48fTquratWttv1UvLy/Pzc0N4w3DeLvx8vKSy+WUzsWLF5kFeRMaiujItOxKSEjYvHkzutFkvN14e3tXV1fTfX18fDZu3Eg3ysrKqBUafmgHGmZ27tw5Y8aM1NRUmj4HBwejG01G3U3TeqqkpCQuLo6GH3d3d59GtER3dXWNjIx8//5901UM3TDQTTNafhcUFDx9+vTJkycvX76kNZTmXdANA91wQTcMdMMF3TDQDRd0w0A3XNANA91wQTcMdMMF3TDQDRd0w0A3XNANA91wQTcMdMMF3TDQDRd0w0A3XNANA91wQTcMdMMF3TDQDRd0w0A3XNANA91wQTcMdMMF3TDQDRd0w0A3XNANA91wQTcMdMMF3TDQDRd0w0A3XNANA91wQTcMdMMF3TDQDRd0w0A3XNANA91wQTcMdMMF3TDQDRd0w0A3XNANA91wQTcMdMMF3TDQDRd0w0A3XNANA91wQTcMdMMF3TDQDRd0w0A3XNANA91wQTcMyXZDTZSXlyuVSpVKpVarNT8vCN3oT4LdUCvJycmBgYEeHh6TJ092cXHx9fXdvXt3dnZ2UyjoRn+S6oYGlczMzDlz5qxcuTIpKamgoIAa+vbt24MHDw4ePDhr1qyIiIjS0lJ0oz/pdHP06NGMjIypU6empqb+/PmT2ae+vv7z589BQUFLly6lntCNnqTTzdq1a6dNm3b//v029qSeaMhZsWKFo6MjutGHRLrp1auXlZXVuXPn2v7Qw4bGyc38+fNlMhm60YdEujEzM3N1dWU+NKo1crmcOkM3+pBIN9QBXYA49y8rK7OxsUE3+pBINzS/iYmJYbbT/Nff3//48ePMx66qVKqRI0eiG31Ip5vfny/evn17ly5dzM3NX716pbkd63D9SaGb7Ozsvn37RkdHM9vT0tIGDx7s7u5eWlqquV2pVDo4OPj6+tbW1nI+BLphSKGbL1++2Nrarlq1qrq6WnM7ZfHp0yeFQsHsn5+f379//7CwMM0XH9qGbhhS6Ib6mDNnzvDhwwsLC7XuTAv12NhYmkenp6fzPwS6YUihG3LhwgVaitOlSusQQoMTTW6cnZ2Zi1fb0A1DIt3QEsnNzY1+tXK5vI2n/ioqKvz8/KiwhIQErc8QakI3DIl0Qx4/fmxvb29tbZ2cnPyfr0/RXIeW5aamphs3bqysrNTp4OiGIZ1uqIzbt2+PHj26T58+y5Yty8jI+PjxY1lZWUlJSW5u7qFDh+jyJJPJKBraqOvB0Q1DOt00NKZTUFAQEBBgaWlJidBv2tHR0c7OztzcnCbC48ePT0xM1HWkaYJuGJLqpklNTQ2ttE+ePBkYGDh06FAPD4/t27dfuXKFJsI6zWk0oRuGBLtpQZUsXLjw7t27gnNpgW4YUu6GLFq06N69e/ofB90w0A0XdMNAN1z+s5u6ujo6+IEDB6Kjo2k6derUqbi4uP3792dlZen/iB0cuuHS2njz48eP+fPnjxkz5sWLF/RVmo9TOsePH9f/ETs4dMOltW5oxu3n5zdhwoSWl9apJKpH/0fs4NANl5CQkEGDBmntRqVSyeVy/pfZxQvdcNm7d6+9vf2XL1+Y7U3d2Nra0uUpPj4+KChIpz/PEC90w+XgwYOOjo5FRUXM9qZuaH6Tk5Pz7NmzlJSUPXv2oBvR+zvdtFynqqqqCgoK9H+aseNDN1w4uzEe6KYtLVcczW5oY8uIolarFy9eTNcphUJhDMNMC3TTquLi4q1bt7548aJBo5uampoTJ04kJydTJRTQ7du3Q0NDaTqcmppKDRn03Ds0dNOq9+/fjxo1auHChUqlsqmbr1+/Xr16lRbkkZGRRjW6/A7dtIrKuHTp0sCBA6OiomgdTt1kZmaOHTvWx8fn9/dIGBt00xa6Ku3YscPCwoJasbW1nTlz5ogRI54/f27AMxQpdKMFDS0UTY8ePbp162Zubt40szHU6YkXutGOBhgHB4euXbuGh4czb+0zWuhGOxpgaLlE622d3nIlbeiGC010VCqV/seRDHQDQqAbEALdgBDoBoRANyAEugEh0A0IgW5ACHQDQqAbEEJk3dTV1RUVFX3k5u3tnZaWxr8/53/qB5F1o1AoPD09ra2tbfjIZDJLS0vOnUlCQkJ7f4viILJuSktLx40b5+PjE29o+/bts7Cw4P+QTiMnym527Nhh8CN//vx5+PDh6IYTummGbnSCbpqhG52gm2boRifophm60YkUuqn+l0qlqqmpqa+vr6ioKC8v1+mNB+hGJ6LvJicnJyAggH7fMTExc+fO3b9//40bN4KDg+n2w4cP+Y+MbnQi+m4qKytdXFz8/f2Li4upGCsrq/T09O/fv4eEhAQGBvL/Kxp0oxPRd0O8vLz27dvX0PiBmnZ2dnl5eXT78OHDs2fP5n+7E7rRiaS6efPmzbBhw5q6OXLkiKenJ7r5Q9BNM3SjE9F3Q2uoKVOmhIWFqdXqrKwsCwsLmuXQ7YiIiEmTJvG/wxLd6ET03dCc5syZM6mpqTQvvnv37unTp2/dukW309LSEhMTmU+AbgO60YnouzEUdKMTdNMM3egE3TRDNzoRZTehoaEKQ8vPz7ezs0M3nETZzeDBg/8xNCcnp549e6IbTiLrprKyMjY2NuyPyczMbO9vURxE1g10EOgGhEA3IAS6ASHQDQiBbkAIdANCoBsQAt2AEOgGhEA3IAS6ASHQDQiBbkAIdANCoBsQAt2AEOgGhPgflJ7G6mK1bMIAAAAASUVORK5CYII=\"></li></ol>"
+    "diagram": "",
+    "choiceFigures": [
+      "<img style=\"display:block;width:100%;max-width:155px;height:auto;margin:auto\" loading=\"lazy\" alt=\"選択肢1の滑車図\" src=\"data:image/png;base64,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\">",
+      "<img style=\"display:block;width:100%;max-width:155px;height:auto;margin:auto\" loading=\"lazy\" alt=\"選択肢2の滑車図\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAL0AAACvCAIAAAAnq0j3AAAACXBIWXMAAA7EAAAOxAGVKw4bAAASQklEQVR4nO2dfVjN9//HG3NzCllC7mpzGeVmNcSan0wlJIkaYe6bm1lDpbFrTMlVq82Wua6Smy5bNEPNTShbYisyohuHiuSmEOmOxFi/59W5Lvp+zsf5fM77czqd0/V6/NFVn97n9f6c8358Xu/X65xTx6COINTHoKlPgNBLyBuCBfKGYIG8IVggbwgWyBuCBfKGYIG8IVggbwgWyBuCBfKGYIG8IVggbwgWyBuCBfKGYEEb3rx48aK8vPwhoTkqKyu1sHAq0IY3ZWVljo6OQ3SewYMH68sU06ZN+/fff7Wwdq9DG948efIkNjZ2mzQWL148btw4iUFUY2Njs3bt2saLHxoaamlpuXXrVumh4uPjkcW1sHavQ2/qm99++23lypWNOoWbm1tmZmbjxS8sLHRwcHj+/HnjTaE1yJtXkDfiIW9eQd6Ih7x5BXkjHvLmFeSNeMibV5A34iFvXkHeiEfXvamtrS0oKNi/f/+8efPwoO/evTsnJ+fRo0canKKiouLcuXMxMTEDBw5ctWpVYmLizZs3NfisGkQpLi5OTk4OCgp69913o6OjT58+XVZW9t9//2lqCu2ju97g4U5LS/Py8urSpUvr1q3bt2/foUOHNm3aGBsbOzs7JyQkQCmJU1RXV2/bts3Ozs7IyKht27aI3K5dO8xlbm6+ePHi3NxciUuLm1+7ds3X17d3794Ii1kwBSaSyWRDhgyJiIiAPRLvQlOho948efLk22+/7dSpk5mZ2fz58/ft24eUcP78eSQDPz+/Pn36YA2wtPfv32eeAruGu7s7VtHa2jowMPCPP/7AJpWRkbFz505PT8+OHTv26tXrl19+YU488P7gwYN9+/aFi66urlu3bk1PT79w4cKJEydCQ0OHDRuGqZFB5XI5811oQnTRm6dPn65duxYX5YQJE7CWnIIAF/H169eXLFkCdWbOnFleXs4wRVFR0ahRo3D1r1u37u7du8onkJKSMnz4cNizY8cOhooEJ4mM2LVrV+x9sAeXAWcAMs0PP/zQuXNnGxuby5cvM9yFpkXnvMEjjhIYu9L06dNLS0tfN6ympubrr7+GOkgV6r5Sg9vOnTsX0iAHqEgnSEj29vbdu3dHOaJWfAAVkBThRHZ29uvGQEfkUeRUXB6osdSdomnROW/gytChQwcMGIDiVPXIyspKbDTdunVDIaLWFNjsIM3y5cuRV1SP/Oeff3r06OHh4aFWLQUhFi1a9NZbbyUlJamukDAyJCTE0NAQm6N+lck6583evXvxOG7ZskXM4FOnTqF6WLNmjfj4SDDIZKhdrl69KjgY6+rv74+UgOpK/BSohZGlPvnkEzG24TrBRTJmzJjHjx+Ln6LJ0S1vsE5Lly7t2bMnKhjOr17UwzmIlDNixIgPP/xQ/IOOagbdzaxZs549e6Y8u/JF//fff2PTRO8j9j7UP9XUqlUr1Dec4wiuPAV+DAgIMDU1zcvLEz9Fk6Nb3qDycHJyQkHK2UFQ/CLzT548mZMk8KB7e3u//fbbt27dEjkFth4TE5OwsDDOcRQxmBr1OKeGvXfvHjxeuHCh+H0EhRf2QY4H0BSF8OjRo7F5ccbHxcVBzWPHjomMrwvoljfV1dW2trYuLi6cchXtMbrWli1bRkZGcm6CfQS9uphNR0FqaioWdfv27ZzjK1asMDAwQIODVqvh8YcPH1pZWU2dOlW8N5999hlU49RnUB89Oab4+OOPOeMPHTrUoUMHbNAi4+sCOufNkCFDxo0bx/EGRYCnpyc655ycHM5NfH190e6K9+bEiRNYJHRSnOPHjx/H1J9//jnnyWg0zP369cNii/dm8eLFqG9u3LjR8KDiyQVra2tlP9CoI99gdxMZXxfQRW9Qryi3x6gxsYMoLx72L3W9QSmNLYNzHJGxSyoXPffv3zc3N1fXGzRTyqeEO4U6TLlKgzFoBcgbdhTeWFhY3L59W8x45AYHB4cuXbqo5Y1MJkNVpKwIL2fPnkV+Utcb1MVHjhwRMxhhkYfatGlD3rCj8MbIyGjDhg2Cz+bhEf/9999R5KrrDeJDTRTIgoOR5D799FMsqrretG7d2t3dvaqqSnAwmnbUT6jeyBt2FN4MHjwYWSQ5OVn1UsnlclRC6FAY6puJEyd6eHiUlJSoGImeOSYmZuzYsQz7FEp1V1fX8PBw1U8tolieM2cOTganRN6wo/BmwoQJKSkpUCchIYH3cUcqwvaBYTt37mSri9GXIaVNmzYtPz+fVwgUItHR0ePHj09PT+/fv7+63vTq1SstLQ1qouHn/Rs5REPDhe3Sz88PxpA3klB4gysVxQd6bzc3Nx8fH3yDZhiu4LFG5r906VJQUJCTk1N8fDwqzZUrVzJ4s2PHDlTZUVFRjo6OmzZtKigogCiIj4Do3WDt7NmzZ8yYAavQT7F5c6uehQsX4raode7evYs7hSCYF60+TgCZLDQ0FCXa4cOHyRtJvPRG0U89ePBgy5Yt+BHXPZI5NHJxccHDHRwcjIdesZDM3tTVX/S5ubmI4OzsjOyF+JgFex/yxJ49exQNOZRl9qau/g0h0MLLywunrbgLuDuYDg0/CizFK+3kjVQ43ihAcVpYWHjhwoXMzMy8vDyMaXgTKd4ogBCoM1AtnT9//uLFi9g+GrZaEr1RoHjLX1ZWFqZAvsT10DAaeSMVXm9UI90b1WjEG9WQN1Ihb/QF8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oYX8kYA8oaXZugNFri2traqqqqiogIBOZ8MohFvXrx48fjx48p68A3ng+nJG20j0RssZ2FhYURExOzZsx0cHEaOHDlmzBhvb+/t27eXlJQoFl6iN0+ePPnrr79Wr149efJk+3omTZrk7+9//Pjxl58pTN5oGyne1NTUbNmyxdHRce3atSdPnrxz5w7yDRbv2LFjK1asGDt2bEJCwrNnz6R4c/PmzaVLl7q5uUVHR2dnZz+sRy6X//zzz56ennPmzLly5QqGkTfahtmbnJycr776ysvL6/Lly8oflIdop0+fdnFx2bx5MxIDmzd5eXmIEBoaWl5erlzrPHr0KCoqCuktMzOTvNE2bN507tzZx8cHe9ODBw9UjCwqKsLCf/HFFwzeQAjsR0gzKk4MvsbHx48fPx4JibzRKmzeyGQyW1vb69evCw4+d+5cnz59MF5db0xMTJYvXy74Ua4okENCQjCYvNEqbN60aNECG5CYPhkpAbVOq1at1PWme/fu+fn5YsYXFxdbWVmRN1qFzRtDQ8OsrCyR4w8cONC2bVt1vUFrxmm2Xwf0RY1M3mgVNm86derESQbIK/Bj/vz5Z86c4YxHXdy+fXt1vUFxw8lnONWgoKBVq1bdv3+fc5MFCxaQN1qFwZuAgADlzw9Hd2NjY2NgYIBQnPVm68ORQpTjIG9hy4uNjeXchPopbcPgTWBgoLGxsVwub3jw6dOnS5cuRX8eHh7OWe+jR4+2a9cuLi5OZPzKysqhQ4eOHTuW097DVJwqlFL+/PpZs2ah+lb94eQNIW+kwuANDMBFf+jQIc5xpBxc8cofPx4REYF9Kj09XWT82tpaJBuUukg8DY9DR+xQd+/e5XiJef+vHs7nx6qAvJEKgzd5eXmdO3detGiRmJvU1NQ4OTkNGDBAuShRwcaNG5GikpOTxQxG+unYsaO/v7/410HJG6kwePPs2bNp06ZhSzp37pzgYBTLMGDNmjXKzymr4MqVK+jDJ06cqPhEcRUgOXl7e8Obs2fPio9P3kiFwRuQkZGB0tjZ2fnOnTsqhqEGGjhwoKWlZWFhoVpnhQ78m2++QRUcFham4qk/DNu+fTs2wSVLlqh1/uSNVNi8QfJQVC244eten0pLSxs2bJipqSlSjvgd5CVlZWUTJkzA6gYHB/O+PoUz37x5M3bMkSNH3r59W63g5I1U2Lypq397w3fffQctevfuvW7dOmwTpaWlqGRRt6ampi5btszMzMzc3PzXX38V+fSdMjdv3pwyZQq2udGjR8fExBQUFJTVg+yF2tzFxQW/QvGETU3dyOSNVJi9qasvdJKSkrByxvVYWFigSe7ZsyfyEHyaOnUqKla1yhplIOL333+Pnc7IyAgx+/bt269fP+QY/PjOO+/AV2jKEJa8kYoUbxSgdD116lRISMj06dNR9KBK/fHHH1EyIyFp5AxhXklJyd69ewMCAuzs7GxsbHx9fXft2nXjxg3mTEbeSEW6NwpQf6DIGDVqFBpvhmpG5BRbt24NCgqSHp+8kQQW4Nq1a8j8I0aMuHfvnsRoyArwBo2xRs6Nl23btq1fv156HPJGEpcuXbK1tW3ZsmWrVq0cHBxQh0qJRt40KrriDZLNkiVL3njjDYN68E1gYKCUgM3Am6tXr0ZGRm7YsAFfMRe2xYiICJRWEjdxjaBD3jg6Oho0YMaMGVICNgNv4MemTZvQD6akpKDbR+efnJy8YsUKFG3SJ5WIrnhTV//KdosWLRTSvPnmm1FRUVKiNQNvQEJCAn718i2w6Oays7Mp3/wPpaWlc+fONTY2NjU1XbZsWVVVlZRoeuRNYmIi5MAGpPyrht5AmuPHjwu+RqYddMibuvqnff38/DZu3Kj8/gd10SNv0tLSunXr9ueffyr/Ct7IZLLQ0NDo6Gh89fDwqKiokD6jdHTLm7r63Ur8m/FUoEfenDlzpkePHqmpqcq/gjeKt3Dk5uamp6ejuCFv+CFvGsKpb65duyY9E2sE8oYdLXgTHx/f0BvdgbxhR6I3qHMVr1E09AZHXr74im9Q1mCfOn/+fCO9WsIMecOOFG9wYj/99BM6KQjR0JuUlJSwsDDFv7YoKChALezj4wN7pL/wolnIG3akeFNTUzNjxoz+/fvn5eW99KaoqOj999+fOHGixOcgtAB5w47EfSo/P3/QoEGTJk1KSkqCN4cPH545c2afPn1ycnI0eJKNBHnDjvS6+MiRI506dXJ3dzczM5s6daqJicnevXt1rZThhbxhR7o3z58/Dw4OlslkLVu2NDQ0/PLLLwX/5YWOQN6wo5E+HKWMh4dHixYtxo0bV1ZWppET0wLkDTuaev4GpTFq4YsXL0oPpTXIG3Y05Q0KmvLyconvmdcyOudNZGSknZ2dp2RcXV27du06ZcoUxY8vv9EgH3zwgcQ3e+gvOucNMkRGRka6RklOTraxscFXzYbFeTZqPtNldM6bxqCiosLe3l5HXkluHpA3BAvkDcECeUOwQN4QLJA3BAvkDcECeUOwoK/ePH36tLi4+JY45HL58OHD8VXkeETWl9elmwp99SYrK+u99957RxwWFhYymQxfRY63trbOzc1t6ruo0+irN2fPnu3atauvr2+0plm+fLmZmVlmZmZT30WdRo+96dGjR0pKisYjJyUl9ezZk7xRDXnDhbwRA3nDhbwRA3nDhbwRA3nDhbwRQ7Pypra29vnz5zU1NdXV1Yo/mK2qqlL3P9CSN2JoJt5AkcTExHnz5u3bt2/16tWurq4HDhzYtWvXggULcLC0tFR8ZPJGDM3Em7r6v6a2sLCIiYmprKwMDg4eNmyYXC4vKyuzs7Pbs2eP+MjkjRiajzdIKlZWVooP1Ny9e7e9vb3iX5q5ubmFh4eLj0zeiKF5ehMXFzdq1CiFN+7u7iEhIeIjkzdiIG+4kDdiaCbeoHu6dOmSubn50aNH0VVt2rRp0KBBt2/fRmP10Ucf+fn5if+DFfJGDM3EG/RTGRkZKIpPnjz54MGDw4cP79y5Mzc39/r167Gxsfv378dBkZHJGzE0E280CHkjBvKGC3kjBvKGC3kjBj32pnv37gcPHizXNPHx8TCSvFGNHntjYmKCxnu4prG0tDQ1NSVvVKOv3ty6dWv9+vVfNQ6IXFxc3NR3UafRV2+IpoW8IVggbwgWyBuCBfKGYIG8IVggbwgWyBuCBfKGYIG8IVggbwgWyBuCBfKGYIG8IVggbwgWyBuCBfKGYIG8IVj4f0drcTJpVEbdAAAAAElFTkSuQmCC\">",
+      "<img style=\"display:block;width:100%;max-width:155px;height:auto;margin:auto\" loading=\"lazy\" alt=\"選択肢3の滑車図\" src=\"data:image/png;base64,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\">",
+      "<img style=\"display:block;width:100%;max-width:155px;height:auto;margin:auto\" loading=\"lazy\" alt=\"選択肢4の滑車図\" src=\"data:image/png;base64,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\">",
+      "<img style=\"display:block;width:100%;max-width:155px;height:auto;margin:auto\" loading=\"lazy\" alt=\"選択肢5の滑車図\" src=\"data:image/png;base64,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\">"
+    ]
   }
 ];
