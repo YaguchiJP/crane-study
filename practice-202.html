@@ -430,7 +430,7 @@ function questionHTML(q,n,answer,showFeedback=true,locked=answer!==undefined){
   const state=reveal?(j===q.ans?'correct':selected?'wrong':''):'';
   return `<button class="option ${state} ${selected?'selected':''}" data-j="${j}" aria-pressed="${selected}" ${locked?'disabled':''}>${q.choiceFigures?.[j]??""}${j+1}. ${escapeHtml(opt)}${selected?'（選んだ答え）':''}</button>${reveal&&selected&&q.feedback?explanation():''}`;
  }).join('');
- return `<article class="question"><div class="qtag">第${n+1}問 ／ ${escapeHtml(q.subject)} ／ ${q.mode==='basic'?'基礎':'本番形式'}</div><h2>${escapeHtml(q.q)}</h2>${q.diagram?`<div class="diagram">${q.diagram}</div>`:''}${choices}${reveal&&!q.feedback?explanation():''}${reveal?optionReview(q,answer):''}</article>`;
+ return `<article class="question"><div class="qtag">第${n+1}問 ／ ${escapeHtml(q.subject)} ／ ${q.mode==='basic'?'基礎':'本番形式'}</div><h2>${escapeHtml(q.q)}</h2>${q.diagram?`<div class="diagram">${q.diagram}</div>`:''}${choices}${reveal&&!q.feedback?explanation():''}${reveal?optionReview(q,answer):''}${reveal&&q.subject==='力学'&&/滑車|ロープ部分|ロープの掛け数/.test(q.q)?'<details class="pulley-film" style="margin:16px 0"><summary style="cursor:pointer;border-radius:12px;background:#205a48;color:white;font-weight:700;padding:14px">動画で理解する｜滑車の数え方（3分20秒）</summary><p>関連過去問　令和8年4月公表 問40</p><video controls playsinline preload="none" aria-label="令和8年4月公表 問40 組合せ滑車" style="display:block;width:100%;max-width:360px;max-height:70vh;aspect-ratio:9/16;margin:14px auto;background:#102d48;border-radius:12px" src="HBJ-R8-04-Q40.mp4"></video><a href="HBJ-R8-04-Q40.mp4" target="_blank" rel="noopener">動画を直接開く</a></details>':''}</article>`;
 }
 function mockReasonHTML(q,confirmed){
  const reason=session.reasons[q.i];
@@ -502,4 +502,4 @@ if(predictionFor(pageParams.get('mode'))){
   startSubject(requestedSubject||activeSubject,false);
 }
 window.addEventListener('pageshow',()=>{if(!['mock',...Object.keys(predictions)].includes(pageParams.get('mode'))&&!location.hash)window.scrollTo({top:0,left:0,behavior:'instant'})});
-</script><nav class="hbj-home-nav hbj-home-nav-bottom" aria-label="ページ下部の移動"><a href="index.html">⌂ トップページに戻る</a></nav></body></html>
+</script><nav class="hbj-home-nav hbj-home-nav-bottom" aria-label="ページ下部の移動"><a href="index.html">⌂ トップページに戻る</a></nav><script>document.addEventListener('toggle',function(e){if(e.target.matches?.('details.pulley-film:not([open])'))e.target.querySelector('video').pause()},true)</script></body></html>
