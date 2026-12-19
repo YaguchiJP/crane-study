@@ -122,7 +122,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #b9684d!important;outline
 .prediction-figures li{padding:4px}
 .prediction-figures img{display:block;width:100%;height:auto}
 #predictionPdfs:not([hidden]){display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
-</style></head><body><nav class="hbj-home-nav" aria-label="ページ移動"><a href="index.html">⌂ トップページに戻る</a></nav><main class="wrap"><div id="hbj-continue" hidden style="margin:12px auto;max-width:920px;padding:12px;background:#edf8f3;border:1px solid #266551;border-radius:16px;color:#173e35"><strong>途中の試験があります</strong></div>
+</style></head><body><nav class="hbj-home-nav" aria-label="ページ移動"><a href="index.html">⌂ トップページに戻る</a></nav><main class="wrap"><div id="hbj-continue" hidden style="margin:12px auto;max-width:920px;padding:12px;background:#fff1f6;border:1px solid #c2185b;border-radius:16px;color:#881343"><strong>途中の試験があります</strong></div>
 <script>
 function listAttempts(){
  const box=document.getElementById('hbj-continue');
@@ -132,7 +132,7 @@ function listAttempts(){
    const x=JSON.parse(localStorage.getItem('hbj:attempt:'+mode));
    if(!x||!Number.isInteger(x.pos)||x.pos<0||x.pos>=40)continue;
    const a=document.createElement('a');
-   a.style.cssText='display:block;background:#205a48;color:white;padding:12px;margin-top:8px;border-radius:10px;text-decoration:none;font-weight:bold';
+   a.style.cssText='display:block;background:#c2185b;color:white;padding:12px;margin-top:8px;border-radius:10px;text-decoration:none;font-weight:bold';
    a.href='practice-202.html?mode='+mode+'&resume=1&rev=20261220';
    a.textContent=(mode==='mock'?'本番形式40問':'予想問題 Ver.'+mode.slice(-1))+'　問'+(x.pos+1)+'から再開 ›';
    box.append(a);

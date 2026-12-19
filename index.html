@@ -185,7 +185,7 @@ html,body{max-width:100%;overflow-x:clip}
 @media(max-width:420px){.hbj-promo{padding:0 18px}.hbj-promo video{max-width:300px}}
 </style></head><body><section aria-label="レオナビ、クレーンくん、エンジン博士と学ぶ移動式クレーン運転士試験対策" class="showcase"><div class="showcase-inner"><img alt="HBJの学習教材。中央のレオナビ、左のクレーンくん、右のエンジン博士が、原動機及び電気・力学・クレーン・関係法令の学習を案内" class="showcase-art" fetchpriority="high" src="hbj-hero-large-text.png"/><a aria-label="原動機及び電気に関する知識：エンジン攻略講座を開く" class="hotspot engine" href="engine-4cycle.html"></a><a aria-label="力学の計算問題と電卓操作を学ぶ" class="hotspot mechanics" href="crane-mechanics-quiz.html"></a><a aria-label="移動式クレーンの知識の問題を解く" class="hotspot crane" href="practice-202.html"></a><a aria-label="関係法令の問題演習40問を開く" class="hotspot law" href="practice-202.html?subject=law"></a><a aria-label="学習をはじめる・科目別演習へ" class="hotspot begin" href="#start"></a></div><nav aria-label="教材メニュー" class="quicklinks"><a class="primary" href="practice-202.html">▶ 科目別演習 203問</a><a href="practice-202.html?mode=mock">模擬試験40問</a><a href="practice-202.html?mode=prediction-v1&amp;rev=20261220">1月試験 予想問題 Ver.1 再点検版</a><a href="practice-202.html?mode=prediction-v2&amp;rev=20261220">1月試験 予想問題 Ver.2 再点検版</a><a href="practice-202.html?mode=prediction-v3&amp;rev=20261220">1月試験 予想問題 Ver.3 再点検版</a><a href="practice-202.html?mode=prediction-v4&amp;rev=20261220">1月試験 予想問題 Ver.4 再点検版</a><a href="lessons.html">図解・基礎学習</a><a href="engine-4cycle.html">エンジン攻略講座</a><a href="crane-mechanics-quiz.html">力学・電卓操作8問</a></nav><p class="showcase-note">画像内の4つの学習メニューと「学習をはじめる」をタップできます。下のボタンからも各教材に進めます。</p></section>
 
-<main class="wrap main"><div id="hbj-continue" hidden style="margin:12px auto;max-width:920px;padding:12px;background:#edf8f3;border:1px solid #266551;border-radius:16px;color:#173e35"><strong>途中の試験があります</strong></div>
+<main class="wrap main"><div id="hbj-continue" hidden style="margin:12px auto;max-width:920px;padding:12px;background:#fff1f6;border:1px solid #c2185b;border-radius:16px;color:#881343"><strong>途中の試験があります</strong></div>
 <script>
 function listAttempts(){
  const box=document.getElementById('hbj-continue');
@@ -195,7 +195,7 @@ function listAttempts(){
    const x=JSON.parse(localStorage.getItem('hbj:attempt:'+mode));
    if(!x||!Number.isInteger(x.pos)||x.pos<0||x.pos>=40)continue;
    const a=document.createElement('a');
-   a.style.cssText='display:block;background:#205a48;color:white;padding:12px;margin-top:8px;border-radius:10px;text-decoration:none;font-weight:bold';
+   a.style.cssText='display:block;background:#c2185b;color:white;padding:12px;margin-top:8px;border-radius:10px;text-decoration:none;font-weight:bold';
    a.href='practice-202.html?mode='+mode+'&resume=1&rev=20261220';
    a.textContent=(mode==='mock'?'本番形式40問':'予想問題 Ver.'+mode.slice(-1))+'　問'+(x.pos+1)+'から再開 ›';
    box.append(a);
